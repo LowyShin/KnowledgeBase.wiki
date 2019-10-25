@@ -6,4 +6,7 @@ git filter-branch --force --index-filter  'git rm --cached --ignore-unmatch kvex
 git push origin master
 ```
 
+* GitHubでユーザ名・パスワード省略（push, pull）
+  * https://qiita.com/azusanakano/items/8dc1d7e384b00239d4d9
+
 
