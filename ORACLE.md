@@ -1,6 +1,4 @@
-## Spec Check SQL for License and sizing
 
-https://github.com/LowyShin/Lowyworkenv/blob/master/HGJ/ORACLE_Spec_chk_script.sql
 
 ## Useful SQL
 
