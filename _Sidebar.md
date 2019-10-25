@@ -6,3 +6,4 @@
 * [[Python]]
 
 * [[ORACLE]]
+* [[SQL Server]]
