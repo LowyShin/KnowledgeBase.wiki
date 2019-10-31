@@ -10,8 +10,8 @@ git push origin master
   * https://qiita.com/azusanakano/items/8dc1d7e384b00239d4d9
 ```sh
 echo "machine github.com">~/.netrc
-echo "login ai@netbako.com">~/.netrc
-echo "password lowywkehd7841">~/.netrc
+echo "login ai@netbako.com">>~/.netrc
+echo "password lowywkehd7841">>~/.netrc
 ```
 
 
