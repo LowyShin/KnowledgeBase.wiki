@@ -1,5 +1,5 @@
 
-* Fileに特定文字が含まれているのかを判断
+* Check word contains the file
 
 ```shell
 strTxt=`cat ../gitrst.txt`
