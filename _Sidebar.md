@@ -1,4 +1,4 @@
-## [[Home]]
+## [Home](https://github.com/LowyShin/KnowledgeBase/wiki)
 
 * [git](https://github.com/LowyShin/KnowledgeBase/wiki/git)
 
