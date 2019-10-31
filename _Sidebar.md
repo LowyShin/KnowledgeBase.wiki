@@ -2,11 +2,11 @@
 
 * [git](https://github.com/LowyShin/KnowledgeBase/wiki/git)
 
-* [[Apache-Drill]]
-* [[Python]]
+* [Apache-Drill](https://github.com/LowyShin/KnowledgeBase/wiki/Apache-Drill)
+* [Python](https://github.com/LowyShin/KnowledgeBase/wiki/Python)
 
-* [[ORACLE]]
-* [[SQL Server]]
+* [ORACLE](https://github.com/LowyShin/KnowledgeBase/wiki/ORACLE)
+* [SQL Server](https://github.com/LowyShin/KnowledgeBase/wiki/SQL Server)
 
 
 ## Projects
