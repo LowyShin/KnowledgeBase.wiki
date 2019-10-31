@@ -1,6 +1,6 @@
-[[Home]]
+## [[Home]]
 
-* [[git]]
+* [git](https://github.com/LowyShin/KnowledgeBase/wiki/git)
 
 * [[Apache-Drill]]
 * [[Python]]
