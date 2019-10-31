@@ -6,7 +6,7 @@
 * [Python](https://github.com/LowyShin/KnowledgeBase/wiki/Python)
 
 * [ORACLE](https://github.com/LowyShin/KnowledgeBase/wiki/ORACLE)
-* [SQL Server](https://github.com/LowyShin/KnowledgeBase/wiki/SQL Server)
+* [SQL Server](https://github.com/LowyShin/KnowledgeBase/wiki/SQL-Server)
 
 
 ## Projects
