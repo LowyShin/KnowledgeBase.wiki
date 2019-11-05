@@ -2,6 +2,19 @@
 
 ## Useful SQL
 
+* all table size
+  * https://www.zanmai.net/blog/data/252.html
+```sql
+SELECT 
+      a.table_name
+      ,a.num_rows
+      , b.MB
+FROM all_tables a
+      , (Select Segment_Name,Sum(bytes)/1024/1024 MB From all_segments Group By Segment_Name) b
+WHERE a.table_name = b.Segment_Name
+ORDER BY a.num_rows desc, b.MB desc;
+```
+
 * Update Join
   * http://www.mitene.or.jp/~rnk/TIPS_ORCL_UPDATE.htm
   * https://codeday.me/jp/qa/20190309/382305.html
