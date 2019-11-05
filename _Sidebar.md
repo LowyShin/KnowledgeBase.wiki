@@ -7,6 +7,10 @@
 * [SQL Server](https://github.com/LowyShin/KnowledgeBase/wiki/SQL-Server)
 * [[Shell]]
 
+## Hobby
+
+* [[Electronic goods]]
+
 ## Projects
 
 [LowyWorkEnv](https://github.com/LowyShin/Lowyworkenv/wiki)
