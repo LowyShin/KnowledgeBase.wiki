@@ -43,4 +43,12 @@ ORDER BY a.num_rows desc, b.MB desc;
   * https://devlights.hatenablog.com/entry/20091005/p1
   * user_tables -> all_tables のようにuserをallに変えたら異なるユーザーが作成したリソースが確認できる。
 
+* Ranking
+  * https://sql-oracle.com/?p=1246
+```sql
+SELECT stu_no,activity,score,
+ RANK() OVER (ORDER BY score) score_rank
+FROM student
+ORDER BY score_rank;
+```
 
