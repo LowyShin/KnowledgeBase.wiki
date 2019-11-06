@@ -52,3 +52,17 @@ FROM student
 ORDER BY score_rank;
 ```
 
+## Client
+
+### Freeware
+
+* Oracle Instant Client
+  * https://www.oracle.com/technetwork/jp/database/database-technologies/instant-client/overview/index.html
+
+### Shareware
+
+* Orange Client
+  * http://www.warevalley.com/solutions/orange.asp
+* Toad
+  * https://www.quest.com/products/toad-for-oracle/
+
