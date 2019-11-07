@@ -1,3 +1,7 @@
+* Kill all process fixed name
+  * `ps aux | grep <processname> | grep -v grep | awk '{ print "kill -9", $2 }' | sh`
+  * https://qiita.com/masarufuruya/items/409679c1006980ef1b60
+
 * split - separate the file
   * https://uxmilk.jp/8584
 ```shell
