@@ -5,7 +5,19 @@
 
 ## Start and stop
 
-* https://mkil.tistory.com/336
+* Starting Oracle service
+  * Switching Oracle Account
+    * `root@localhost#>su - oracle`
+  * execute sqlplus
+    * `oracle@localhost$>sqlplus / as sysdba`
+  * start oracle instance
+    * `SQL>startup`
+  * exit from sqlplus
+    * `SQL>quit`
+  * startup listener
+    * `oracle@localhost$>lsnrctl start
+  * referral docs 
+    * kr : https://mkil.tistory.com/336
 
 ## Backup and Restore
 
