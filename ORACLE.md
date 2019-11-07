@@ -3,6 +3,10 @@
 * Product by edition and additional products(jp)
   * https://docs.oracle.com/cd/E16338_01/license.112/b56284/editions.htm#CJACGHEB
 
+## Start and stop
+
+* https://mkil.tistory.com/336
+
 ## Backup and Restore
 
 * Cumulate differential backup and restore(jp)
