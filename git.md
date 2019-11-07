@@ -11,7 +11,7 @@ git push origin master
 ```sh
 echo "machine github.com">~/.netrc
 echo "login ai@netbako.com">>~/.netrc
-echo "password lowywkehd7841">>~/.netrc
+echo "password <password>">>~/.netrc
 
 git config --global user.email "ai@netbako.com"
 git config --global user.name "LowyAI"
