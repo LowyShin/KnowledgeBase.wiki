@@ -1,3 +1,12 @@
+* Performance check
+  * https://yakst.com/ja/posts/3601)
+  * https://qiita.com/saikoro-steak/items/0ae51b4f5de520b37a44
+
+* Repository management
+  * https://server-setting.info/centos/repository-setting.html
+  * https://qiita.com/bezeklik/items/9766003c19f9664602fe
+    * Repository list
+
 * Kill all process fixed name
   * `ps aux | grep <processname> | grep -v grep | awk '{ print "kill -9", $2 }' | sh`
   * https://qiita.com/masarufuruya/items/409679c1006980ef1b60
