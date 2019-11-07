@@ -15,7 +15,7 @@
   * exit from sqlplus
     * `SQL>quit`
   * startup listener
-    * `oracle@localhost$>lsnrctl start
+    * `oracle@localhost$>lsnrctl start`
   * referral docs 
     * kr : https://mkil.tistory.com/336
 
