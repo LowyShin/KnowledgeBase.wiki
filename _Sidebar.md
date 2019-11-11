@@ -6,7 +6,7 @@
 * [ORACLE](https://github.com/LowyShin/KnowledgeBase/wiki/ORACLE)
 * [SQL Server](https://github.com/LowyShin/KnowledgeBase/wiki/SQL-Server)
 * [[Shell]]
-* [[GSheet]]
+* [GoogleSheet](GSheet)
 
 ## Hobby
 
