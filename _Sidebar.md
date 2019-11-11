@@ -7,6 +7,7 @@
 * [SQL Server](https://github.com/LowyShin/KnowledgeBase/wiki/SQL-Server)
 * [Shell](https://github.com/LowyShin/KnowledgeBase/wiki/Shell)
 * [GoogleSheet](https://github.com/LowyShin/KnowledgeBase/wiki/GSheet)
+* [[Azure]]
 
 ## Hobby
 
