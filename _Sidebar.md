@@ -5,12 +5,12 @@
 * [Python](https://github.com/LowyShin/KnowledgeBase/wiki/Python)
 * [ORACLE](https://github.com/LowyShin/KnowledgeBase/wiki/ORACLE)
 * [SQL Server](https://github.com/LowyShin/KnowledgeBase/wiki/SQL-Server)
-* [[Shell]]
-* [GoogleSheet](GSheet)
+* [Shell](https://github.com/LowyShin/KnowledgeBase/wiki/Shell)
+* [GoogleSheet](https://github.com/LowyShin/KnowledgeBase/wiki/GSheet)
 
 ## Hobby
 
-* [[Electronic goods]]
+* [Electronic goods](https://github.com/LowyShin/KnowledgeBase/wiki/Electronic-goods)
 
 ## Projects
 
