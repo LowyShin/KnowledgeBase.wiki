@@ -35,6 +35,11 @@
 
 ## Useful SQL
 
+* Find locked SQL
+```sql
+select * from v$lock where block = 1;
+```
+
 * Update Join
   * http://www.mitene.or.jp/~rnk/TIPS_ORCL_UPDATE.htm
   * https://codeday.me/jp/qa/20190309/382305.html
