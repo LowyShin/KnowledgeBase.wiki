@@ -32,43 +32,6 @@
 
 ## Useful SQL
 
-* SQL on dbms memory
-```sql
-SELECT
-  s.sid, s.serial#, s.status, s.machine, s.osuser, s.module, s.username, s.process, p.program,
-  a.sql_text
-FROM v$session s,
-     v$sqlarea a,
-     v$process p
-WHERE s.PREV_HASH_VALUE = a.hash_value
-  AND s.PREV_SQL_ADDR = a.address
-  AND s.paddr = p.addr
-order by SID
-;
-
-* SQL on dbms memory sorting executed count
-```sql
-select count(1) as CntSQL
-    , SQL_TEXT
-from v$sqlarea a
-group by SQL_TEXT
-order by count(1) desc
-;
-```
-
-* all table size
-  * https://www.zanmai.net/blog/data/252.html
-```sql
-SELECT 
-      a.table_name
-      ,a.num_rows
-      , b.MB
-FROM all_tables a
-      , (Select Segment_Name,Sum(bytes)/1024/1024 MB From all_segments Group By Segment_Name) b
-WHERE a.table_name = b.Segment_Name
-ORDER BY a.num_rows desc, b.MB desc;
-```
-
 * Update Join
   * http://www.mitene.or.jp/~rnk/TIPS_ORCL_UPDATE.htm
   * https://codeday.me/jp/qa/20190309/382305.html
