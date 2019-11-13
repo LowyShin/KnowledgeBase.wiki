@@ -1,3 +1,13 @@
+## Oracle Tuning
+
+* Find SQL Usage
+* Check index and table full scan, etc.
+* add or correct index
+* suggest PK(clustered index)
+* rewrite SQL by data size and statistics
+
+## Referral SQL
+
 * Count executed SQL by machine
 ```sql
 SELECT
