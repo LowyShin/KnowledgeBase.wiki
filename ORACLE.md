@@ -32,6 +32,30 @@
 
 ## Useful SQL
 
+* SQL on dbms memory
+```sql
+SELECT
+  s.sid, s.serial#, s.status, s.machine, s.osuser, s.module, s.username, s.process, p.program,
+  a.sql_text
+FROM v$session s,
+     v$sqlarea a,
+     v$process p
+WHERE s.PREV_HASH_VALUE = a.hash_value
+  AND s.PREV_SQL_ADDR = a.address
+  AND s.paddr = p.addr
+order by SID
+;
+
+* SQL on dbms memory sorting executed count
+```sql
+select count(1) as CntSQL
+    , SQL_TEXT
+from v$sqlarea a
+group by SQL_TEXT
+order by count(1) desc
+;
+```
+
 * all table size
   * https://www.zanmai.net/blog/data/252.html
 ```sql
