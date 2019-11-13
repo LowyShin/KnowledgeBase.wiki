@@ -4,7 +4,7 @@
 * [Apache-Drill](https://github.com/LowyShin/KnowledgeBase/wiki/Apache-Drill)
 * [Python](https://github.com/LowyShin/KnowledgeBase/wiki/Python)
 * [ORACLE](https://github.com/LowyShin/KnowledgeBase/wiki/ORACLE)
-  * [[ORACLETuning]]
+  * [ORACLETuning](https://github.com/LowyShin/KnowledgeBase/wiki/ORACLETuning)
 * [SQL Server](https://github.com/LowyShin/KnowledgeBase/wiki/SQL-Server)
 * [Shell](https://github.com/LowyShin/KnowledgeBase/wiki/Shell)
 * [crontab](https://github.com/LowyShin/KnowledgeBase/wiki/crontab)
