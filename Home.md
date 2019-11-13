@@ -1,4 +1,16 @@
-Welcome to the KnowledgeBase wiki!
+## [KnowledgeBase](https://github.com/LowyShin/KnowledgeBase/wiki)
 
-## Introduce
+* [git](https://github.com/LowyShin/KnowledgeBase/wiki/git)
+* [Apache-Drill](https://github.com/LowyShin/KnowledgeBase/wiki/Apache-Drill)
+* [Python](https://github.com/LowyShin/KnowledgeBase/wiki/Python)
+* [ORACLE](https://github.com/LowyShin/KnowledgeBase/wiki/ORACLE)
+  * [ORACLETuning](https://github.com/LowyShin/KnowledgeBase/wiki/ORACLETuning)
+* [SQL Server](https://github.com/LowyShin/KnowledgeBase/wiki/SQL-Server)
+* [Shell](https://github.com/LowyShin/KnowledgeBase/wiki/Shell)
+* [crontab](https://github.com/LowyShin/KnowledgeBase/wiki/crontab)
+* [GoogleSheet](https://github.com/LowyShin/KnowledgeBase/wiki/GSheet)
+* [Azure](https://github.com/LowyShin/KnowledgeBase/wiki/Azure)
 
+## Hobby
+
+* [Electronic goods](https://github.com/LowyShin/KnowledgeBase/wiki/Electronic-goods)
