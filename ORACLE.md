@@ -29,6 +29,9 @@
 * Oracle stream (jp)
   * https://blogs.oracle.com/supportjp/oracle-database-oracle-streams
 
+## Tuning
+
+  * https://github.com/LowyShin/KnowledgeBase/wiki/ORACLETuning
 
 ## Useful SQL
 
