@@ -105,4 +105,13 @@ where INDEX_NAME in (
 order by TABLE_NAME, INDEX_NAME, COLUMN_POSITION
 ;
 ```
+* Put plan table
+```sql
+explain plan for
+select AAA, count(1) from TABLENAME group by AAA;
 
+select * 
+from PLAN_TABLE
+order by TIMESTAMP desc
+;
+```
