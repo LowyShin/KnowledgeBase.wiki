@@ -35,6 +35,12 @@
 
 ## Useful SQL
 
+* Create DDL script
+```sql
+select dbms_metadata.get_ddl('TABLE','TableName','Owner') from dual;
+select dbms_metadata.get_ddl('Procedure','ProcedureName','Owner') from dual;
+```
+
 * Find locked SQL
 ```sql
 select * from v$lock where block = 1;
