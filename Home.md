@@ -6,6 +6,7 @@
 * [ORACLE](https://github.com/LowyShin/KnowledgeBase/wiki/ORACLE)
   * [ORACLETuning](https://github.com/LowyShin/KnowledgeBase/wiki/ORACLETuning)
 * [SQL Server](https://github.com/LowyShin/KnowledgeBase/wiki/SQL-Server)
+* [MySQL](https://github.com/LowyShin/KnowledgeBase/wiki/MySQL)
 * [Shell](https://github.com/LowyShin/KnowledgeBase/wiki/Shell)
 * [crontab](https://github.com/LowyShin/KnowledgeBase/wiki/crontab)
 * [GoogleSheet](https://github.com/LowyShin/KnowledgeBase/wiki/GSheet)
@@ -14,3 +15,4 @@
 ## Hobby
 
 * [Electronic goods](https://github.com/LowyShin/KnowledgeBase/wiki/Electronic-goods)
+
