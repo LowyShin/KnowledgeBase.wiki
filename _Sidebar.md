@@ -16,7 +16,7 @@
 
 * [Electronic goods](https://github.com/LowyShin/KnowledgeBase/wiki/Electronic-goods)
 
-## Projects
+## Giip
 
-[LowyWorkEnv](https://github.com/LowyShin/Lowyworkenv/wiki)
-
+* [giip docs](https://github.com/LowyShin/giip)
+* [giip website](https://giipasp.azurewebsites.net)
