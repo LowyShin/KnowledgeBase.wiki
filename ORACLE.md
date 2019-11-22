@@ -33,6 +33,20 @@
 
   * https://github.com/LowyShin/KnowledgeBase/wiki/ORACLETuning
 
+## Initialize
+
+* NLS_LANG
+```
+●UTF8
+NLS_LANG=Japanese_Japan.AL32UTF8
+
+●SJIS
+NLS_LANG=Japanese_Japan.JA16SJIS
+
+●EUC
+NLS_LANG=Japanese_Japan.JA16EUC
+```
+
 ## Useful SQL
 
 * Japanese Traditional datetime
