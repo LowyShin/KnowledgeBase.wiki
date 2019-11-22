@@ -35,6 +35,18 @@
 
 ## Useful SQL
 
+* Japanese Traditional datetime
+  * https://www.shift-the-oracle.com/sql/functions/to_date.html
+
+```sql
+SQL> select to_char(SYSDATE, 'EEDL', 'NLS_CALENDAR=''JAPANESE IMPERIAL''')
+  2  from dual;
+ 
+TO_CHAR(DATE'1900-01-01','EEDL','NLS_CALEN
+------------------------------------------
+明治33年1月1日 月曜日
+```
+
 * Create DDL script
 ```sql
 select dbms_metadata.get_ddl('TABLE','TableName','Owner') from dual;
