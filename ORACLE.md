@@ -81,11 +81,20 @@ select * from v$lock where block = 1;
 
 * See free Table space
 ```sql
-SELECT tablespace_name, SUM(bytes), MAX(bytes) 
-FROM DBA_FREE_SPACE 
-WHERE TABLESPACE_NAME in ('DEV_D01')
-GROUP BY tablespace_name
+select a.TABLESPACE_NAME, Capacity, FreeSpace, round( (FreeSpace / Capacity * 100), 2) as FreeRate
+from (
+    SELECT TABLESPACE_NAME, sum(BYTES) as Capacity
+    FROM   DBA_DATA_FILES
+    group by TABLESPACE_NAME
+) a 
+inner join (
+    select TABLESPACE_NAME, sum(BYTES) as FreeSpace
+    from DBA_FREE_SPACE
+    group by TABLESPACE_NAME
+) b on a.TABLESPACE_NAME = b.TABLESPACE_NAME
+order by FREERATE
 ;
+
 ```
 
 * Links
