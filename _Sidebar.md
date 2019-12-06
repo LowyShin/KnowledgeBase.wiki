@@ -5,7 +5,7 @@
 * [Python](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Python)
 * [ORACLE](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/ORACLE)
   * [ORACLETuning](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/ORACLETuning)
-  * [[TableSpaceManagement]]
+  * [TableSpaceManagement](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/TableSpaceManagement)
 * [SQL Server](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/SQL-Server)
 * [MySQL](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/MySQL)
 * [Shell](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Shell)
