@@ -12,6 +12,7 @@
 * [crontab](https://github.com/LowyShin/KnowledgeBase/wiki/crontab)
 * [GoogleSheet](https://github.com/LowyShin/KnowledgeBase/wiki/GSheet)
 * [Azure](https://github.com/LowyShin/KnowledgeBase/wiki/Azure)
+* [Classic ASP](https://github.com/LowyShin/KB-ClassicASP/wiki)
 
 ## Hobby
 
