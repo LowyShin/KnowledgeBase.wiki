@@ -123,6 +123,11 @@ END;
 /
 ```
 
+### Functions
+
+* REGEXP_SUBSTR
+  * https://www.shift-the-oracle.com/sql/functions/regexp_substr.html
+
 ## Client
 
 ### Freeware
