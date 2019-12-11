@@ -17,7 +17,7 @@
 
 ## Hardware
 
-* [[Xeon CPU]]
+* [Xeon CPU](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Xeon-CPU)
 
 ## Hobby
 
