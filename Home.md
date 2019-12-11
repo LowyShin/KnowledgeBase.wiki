@@ -15,6 +15,10 @@
 * [Classic ASP](https://github.com/LowyShin/KB-ClassicASP/wiki)
 * [UIPath](https://github.com/LowyShin/lwrpa-uip-study-ja/wiki)
 
+## Hardware
+
+* [Xeon CPU](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Xeon-CPU)
+
 ## Hobby
 
 * [Electronic goods](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Electronic-goods)
