@@ -4,3 +4,21 @@
   * Set-ExecutionPolicy -Scope CurrentUser RemoteSigned -Force
   * Ref : https://github.com/LowyShin/giipdoc-ko/wiki/Powershell-%EA%B6%8C%ED%95%9C-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0
 
+* CPU usage
+```ps1
+$cpuinfo = New-Object -TypeName PSCustomObject
+$cpu = Get-WmiObject Win32_PerfFormattedData_PerfOS_Processor | ?{$_.Name -match "^[0-9]+$"}
+$cpuCnt = 0
+foreach($c in $cpu)
+{
+    $cpuinfo | Add-Member -MemberType NoteProperty -Name $c.Name -Value $c.PercentProcessorTime
+    $cputotal = $cputotal + $c.PercentProcessorTime
+    $cpuCnt = $cpuCnt + 1
+}
+$cputotal = $cputotal / $cpuCnt
+$cputotal
+# for Debug
+# Write-Host "CPU Count : $cpuCnt"
+# Write-Host "CPU Detail : "
+# $cpuinfo
+```
