@@ -9,6 +9,7 @@
 * [SQL Server](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/SQL-Server)
 * [MySQL](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/MySQL)
 * [Shell](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Shell)
+* [PowerShell](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/PowerShell)
 * [crontab](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/crontab)
 * [GoogleSheet](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/GSheet)
 * [Azure](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Azure)
