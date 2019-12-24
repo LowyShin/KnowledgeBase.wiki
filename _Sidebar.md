@@ -14,7 +14,7 @@
 * [GoogleSheet](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/GSheet)
 * [Azure](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Azure)
 * [Classic ASP](https://github.com/LowyShin/KB-ClassicASP/wiki)
-* [UIPath](https://github.com/LowyShin/lwrpa-uip-study-ja/wiki)
+* [UiPath](https://github.com/LowyShin/lwrpa-uip-study-ja/wiki)
 
 ## Hardware
 
