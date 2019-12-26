@@ -1,3 +1,6 @@
+* VS Codeを利用した同期の管理
+  * https://talklowy-jp.blogspot.com/2019/12/vs-codemicrosoft-visualstudio.html
+
 
 * if can not upload large files, and delete original file.. then
 ```shell
