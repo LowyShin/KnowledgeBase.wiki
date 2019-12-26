@@ -22,3 +22,16 @@ $cputotal
 # Write-Host "CPU Detail : "
 # $cpuinfo
 ```
+
+### Math
+
+* Round
+  * `[Math]::Round( 4912.83875 , <位置> )`
+    * <位置>
+      * 0 : 4912.83875
+      * 2 : 4900
+      * -2 : 4912.84
+```ps1
+$num = [Math]::Round(1.4999, -2);
+```
+
