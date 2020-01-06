@@ -112,6 +112,6 @@ select AAA, count(1) from TABLENAME group by AAA;
 
 select * 
 from PLAN_TABLE
-order by TIMESTAMP desc
+order by ID
 ;
 ```
