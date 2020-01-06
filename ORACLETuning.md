@@ -112,6 +112,7 @@ select AAA, count(1) from TABLENAME group by AAA;
 
 select * 
 from PLAN_TABLE
-order by ID
+where to_char(TIMESTAMP, 'YYYYMMDDHH24MISS') in (select MAX(to_char(TIMESTAMP, 'YYYYMMDDHH24MISS')) from PLAN_TABLE)
+order by PARENT_ID, ID
 ;
 ```
