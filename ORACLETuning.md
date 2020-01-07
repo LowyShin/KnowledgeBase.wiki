@@ -72,7 +72,7 @@ ORDER BY a.num_rows desc, b.MB desc;
 
 * FInd table owner and size(rownum) check
 ```sql
-select OWNER, TABLE_NAME, TABLESPACE_NAME, NUM_ROWS 
+select OWNER, TABLE_NAME, TABLESPACE_NAME, NUM_ROWS, TABLESPACE_NAME
 from all_tables 
 where TABLE_NAME in ('<Table name>')
 ;
