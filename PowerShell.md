@@ -1,8 +1,17 @@
 
 * Permission control
-  * Get-ExcutionPolicy
-  * Set-ExecutionPolicy -Scope CurrentUser RemoteSigned -Force
+  * `Get-ExcutionPolicy`
+  * `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned -Force`
+    * It can be executed when download ps1 script
   * Ref : https://github.com/LowyShin/giipdoc-ko/wiki/Powershell-%EA%B6%8C%ED%95%9C-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0
+
+* Export-Csv
+  * ex :  `Get-EventLog system | Export-Csv -path syslog.csv -Encoding UTF8 -NoTypeInformation -Delimiter ``t `
+    * -path : export path
+    * -Encoding : UTF8, Default
+    * -NoTypeInformation : delete first information line
+      * `#TYPE System.Diagnostics.EventLogEntry#system/Microsoft-Windows-GroupPolicy/1500`
+    * ``t : Tab delimiter
 
 * CPU usage
 ```ps1
