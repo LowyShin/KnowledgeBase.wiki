@@ -13,6 +13,7 @@
 
 ### Language
 
+* [Javascript](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Javascript)
 * [Classic ASP](https://github.com/LowyShin/KB-ClassicASP/wiki)
 * [Python](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Python)
 
