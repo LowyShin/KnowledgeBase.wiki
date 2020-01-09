@@ -3,7 +3,9 @@
 * Product by edition and additional products(jp)
   * https://docs.oracle.com/cd/E16338_01/license.112/b56284/editions.htm#CJACGHEB
 
-## Start and stop
+## Management
+
+### Start and stop
 
 * Starting Oracle service
   * Switching Oracle Account
@@ -18,6 +20,29 @@
     * `oracle@localhost$>lsnrctl start`
   * referral docs 
     * kr : https://mkil.tistory.com/336
+
+### Delete log files
+
+* Listner log delete
+```shell
+$ adrci
+adrci> show homepath
+adrci> show control
+adrci> purge -age 50000 -type alert
+```
+* -aget 50000 : 50000min.
+* when purge, deleted xml log files.
+
+```shell
+$> lsnrctl
+LSNRCTL> show log_status
+LSNRCTL> show log_directory
+LSNRCTL> show log_file
+LSNRCTL> set log_status off
+$> mv <log_file> <bak_file>
+LSNRCTL> set log_status on
+```
+
 
 ## Backup and Restore
 

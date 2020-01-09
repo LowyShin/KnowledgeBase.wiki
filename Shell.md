@@ -29,3 +29,15 @@ if [[ $strTxt == *"file changed"* ]]; then
   echo "File changed!!!"
 fi
 ```
+
+## Basic command
+
+* du
+  * Show directory status
+  * `du -b /data | sort -n | grep -v test >du-data.txt`
+    * -b : show usage by byte
+    * sort -n : sort by number(big size directory is below)
+    * /data : target directory
+
+* `ls -lt`
+  * show files sorting date
