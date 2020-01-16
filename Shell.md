@@ -41,3 +41,7 @@ fi
 
 * `ls -lt`
   * show files sorting date
+
+* mv
+  * `` for i in `find /orgpath -mtime +15 -type f`; do mv $i /targetpath; done ``
+    * The files over 15 days from /orgpath to /targetpath
