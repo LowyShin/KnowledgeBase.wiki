@@ -43,6 +43,15 @@ $> mv <log_file> <bak_file>
 LSNRCTL> set log_status on
 ```
 
+* Select Log
+```sql
+select 
+originating_timestamp,
+module_id,
+message_text
+from v$diag_alert_ext
+```
+* http://ichannel.tokyo/technoracle/%E3%82%A2%E3%83%A9%E3%83%BC%E3%83%88%E3%83%AD%E3%82%B0%E3%81%AE%E6%A4%9C%E7%B4%A2%E6%96%B9%E6%B3%95/2752/
 
 ## Backup and Restore
 
