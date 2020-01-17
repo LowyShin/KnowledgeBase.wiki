@@ -13,3 +13,6 @@
 
 * innodb buffer pool
   * https://corporate.inter-edu.com/developper/1373
+
+* innodb storage engine
+  * https://enterprisezine.jp/dbonline/detail/3829
