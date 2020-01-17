@@ -16,3 +16,10 @@
 
 * innodb storage engine
   * https://enterprisezine.jp/dbonline/detail/3829
+
+## Information
+
+* Characterset vs collation
+  * collation_connection, collation_server
+  * character_server, character_database
+  * https://atsuizo.hatenadiary.jp/entry/2016/08/22/090000
