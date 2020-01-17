@@ -153,6 +153,11 @@ END;
 * REGEXP_SUBSTR
   * https://www.shift-the-oracle.com/sql/functions/regexp_substr.html
 
+### DB Link
+
+* MySQL DB Link
+  * https://qiita.com/mossi/items/d2a8c8c113738bee9f2d
+
 ## Client
 
 ### Freeware
