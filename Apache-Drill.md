@@ -14,6 +14,8 @@ Official : https://drill.apache.org/
   * http://apache.mirrors.hoobly.com/drill/drill-1.17.0/apache-drill-1.17.0.tar.gz
 * Run drill-embedded
   * `./drill-embedded`
+* Run browser
+  * `http://localhost:8047`
 
 ### Windows
 
@@ -34,6 +36,9 @@ takeown /R /F "%userprofile%\drill"
 ```
 * Run drill-embedded
   * Double click `drill-embedded.bat`
+* Run browser
+  * `http://localhost:8047`
+
 
 ## Data connect
 
