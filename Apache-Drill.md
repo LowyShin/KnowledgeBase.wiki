@@ -69,6 +69,11 @@ takeown /R /F "%userprofile%\drill"
 }
 ```
 
+### Custom file
+
+* Modify `http://localhost:8047/storage/dfs` after execute apache drill
+  * You may add file type or working directory information
+
 ## SQL
 
 * Get file form WebUI
