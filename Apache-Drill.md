@@ -69,6 +69,36 @@ takeown /R /F "%userprofile%\drill"
 }
 ```
 
+## SQL
+
+* Get file form WebUI
+```shell
+curl -X POST -H "Content-Type: application/json" -d '{"queryType":"SQL", "query": "select * from mysvr.mydb.`tuser` limit 10"}' http://localhost:8047/query.json >>tuser.181012.json
+```
+
+* Select JSON file (using dfs)
+```sql
+select * from dfs.`/Users/lowyshin/Downloads/mydb.tuser.181012.json` where cast(`rows.role` as varchar)='Admin' order by uid desc;
+``` 
+
+* If fields not fixec(etc log or text file)
+```sql
+select f from (select FLATTEN(`columns`) as f from dfs.`/Users/lowyshin/worker.tsv` t) t2 where t2.f like '%expires%' limit 10;
+```
+
+* Create table 
+```sql
+Create table tRst as select * from dfs.`/Users/lowyshin/worker.tsv`
+```
+
+## fix
+
+* When you can not see data then execute on drill prompt
+```sql
+alter system set `store.json.all_text_mode` = false
+```
+
+
 ## Links
 
 * Apache Arrow(PyArrow)を使って簡単かつ高速にParquetファイルに変換する
