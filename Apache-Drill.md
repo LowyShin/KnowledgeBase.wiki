@@ -35,7 +35,39 @@ takeown /R /F "%userprofile%\drill"
 * Run drill-embedded
   * Double click `drill-embedded.bat`
 
+## Data connect
 
+### MySQL
+
+* Download MySQL JDBC Connector 
+  * https://dev.mysql.com/downloads/connector/j/5.1.html
+* Add connection string to Apache drill
+```json
+{
+  "type": "jdbc",
+  "driver": "com.mysql.jdbc.Driver",
+  "url": "jdbc:mysql://my.server.net:3306",
+  "username": "myroot",
+  "password": "mypwd",
+  "enabled": true
+}
+```
+
+### PostgreSQL
+
+* Download PostrgreSQL JDBC connector
+  * https://jdbc.postgresql.org/download.html
+* Add Connection string on Apache Drill
+```json
+{
+  "type": "jdbc",
+  "driver": "org.postgresql.Driver",
+  "url": "jdbc:postgresql://psql.server.net:5432",
+  "username": "psroot",
+  "password": "pspwd",
+  "enabled": true
+}
+```
 
 ## Links
 
