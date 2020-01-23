@@ -23,3 +23,8 @@
   * collation_connection, collation_server
   * character_server, character_database
   * https://atsuizo.hatenadiary.jp/entry/2016/08/22/090000
+
+## Trouble shooting
+
+* `InnoDB: Doing recovery: scanned up to log sequence number 2938498040110`
+  * https://yakst.com/ja/posts/53
