@@ -45,3 +45,21 @@ fi
 * mv
   * `` for i in `find /orgpath -mtime +15 -type f`; do mv $i /targetpath; done ``
     * The files over 15 days from /orgpath to /targetpath
+
+## Server Configuration
+
+### disable root on ssh connection
+
+* Make sure create user by `adduser` and connect test before this process!!
+
+`sshblockroot.sh`
+
+```sh
+cp /etc/ssh/sshd_config /etc/ssh/sshd_config.bak
+
+sed -e "s/PermitRootLogin yes/PermitRootLogin no/g" /etc/ssh/sshd_config>/etc/ssh/sshd_config_bak
+sed -e "s/#PermitRootLogin/PermitRootLogin/g" /etc/ssh/sshd_config_bak>/etc/ssh/sshd_config
+rm -f /etc/ssh/sshd_config_bak
+
+service sshd restart
+```
