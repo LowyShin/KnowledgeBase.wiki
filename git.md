@@ -21,7 +21,19 @@ git config --global user.name "LowyAI"
 ```
 
 * Git clone
+```sh
+git clone https://github.com/LowyShin/giipAgentLinux.sh
+```
+
 * git pull
+```sh
+git pull origin master
+```
 * git push
+```sh
+git add .
+git commit -m "changes comment"
+git push origin master
+```
 
 
