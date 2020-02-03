@@ -20,6 +20,20 @@
     * `oracle@localhost$>lsnrctl start`
   * referral docs 
     * kr : https://mkil.tistory.com/336
+* Stop oracle service
+  * `su - oracle`
+    * change oracle account
+  * `emctl stop dbconsole`
+    * Stop oracle enterprise manager
+  * `lsnrctl stop`
+    * Stop listener
+  * `sqlplus / as sysdba`
+    * Login sqlplus
+  * `shutdown immediate`
+    * shutdown oracle process when waiting exist connection
+  * `shutdown abort`
+    * shutdown oracle process aborting all connection
+    * use when take too long time on `shutdown immediate` command
 
 ### Delete log files
 
