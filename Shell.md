@@ -64,3 +64,8 @@ rm -f /etc/ssh/sshd_config_bak
 service sshd restart
 ```
 https://talklowykr.blogspot.com/2020/01/linux-root.html#more
+
+* add sudoer to user
+```sh
+usermod -aG wheel mylogin
+```
