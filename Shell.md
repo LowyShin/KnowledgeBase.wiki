@@ -69,3 +69,13 @@ https://talklowykr.blogspot.com/2020/01/linux-root.html#more
 ```sh
 usermod -aG wheel mylogin
 ```
+* check user group
+```sh
+cat /etc/group | grep mylogin
+```
+* check sudoers file open wheel
+```sh
+cat /etc/sudoers | grep wheel
+```
+`notice : delete comment when commented`
+
