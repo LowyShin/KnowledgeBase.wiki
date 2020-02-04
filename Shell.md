@@ -46,6 +46,9 @@ fi
   * `` for i in `find /orgpath -mtime +15 -type f`; do mv $i /targetpath; done ``
     * The files over 15 days from /orgpath to /targetpath
 
+* `diff FileA FileB`
+  * compare with FileA and FileB.
+
 ## Server Configuration
 
 ### disable root on ssh connection
