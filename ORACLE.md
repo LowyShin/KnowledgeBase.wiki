@@ -103,6 +103,12 @@ TO_CHAR(DATE'1900-01-01','EEDL','NLS_CALEN
 明治33年1月1日 月曜日
 ```
 
+* DateDiff
+```sql
+select dtA - dtB as sDatediff from TableA;
+```
+  * https://www.shift-the-oracle.com/sql/functions/function-base-reference-2.html
+
 * Create DDL script
 ```sql
 select dbms_metadata.get_ddl('TABLE','TableName','Owner') from dual;
