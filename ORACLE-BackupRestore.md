@@ -1,0 +1,57 @@
+### RMAN Backup
+
+Shell
+```sh
+rman target / 
+```
+
+RMAN 
+```sql
+backup database;
+```
+
+### RMAN Restore
+
+Shell
+```sh
+rman target / 
+```
+
+RMAN 
+```sql
+startup mount
+restore database;
+recover database;
+```
+
+### redo log file
+
+```sql
+select * from v$log;
+select * from v$logfile;
+
+-- Drop logfile group
+ALTER DATABASE DROP LOGFILE GROUP 4;
+
+-- Add logfile group
+ALTER DATABASE ADD LOGFILE GROUP 7;
+
+-- add logfile to group
+ALTER DATABASE ADD LOGFILE MEMBER '/mnt/sdb1/redolog/redo06.log' TO GROUP 6;
+
+-- rename and change path log file
+ALTER DATABASE 
+  RENAME FILE '/app/oracle/flash_recovery_area/SMARTDB/onlinelog/o1_mf_6_h3hzqkx2_.log'
+           TO '/mnt/sdb1/redolog/redo06.log';
+```
+
+
+* Oracle backup and restore, duplicate, replica planning(jp)
+  * http://cosol.jp/techdb/2019/12/
+* Cumulate differential backup and restore(jp)
+  * https://www.atmarkit.co.jp/ait/articles/0611/02/news126_2.html
+  * https://www.oracle.com/technetwork/jp/database/articles/kusakabe/kusakabe-8-5172663-ja.html
+* Oracle stream(replication) official documentation
+  * https://docs.oracle.com/cd/E16338_01/server.112/b61351/toc.htm
+* Oracle stream (jp)
+  * https://blogs.oracle.com/supportjp/oracle-database-oracle-streams

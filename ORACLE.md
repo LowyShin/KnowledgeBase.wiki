@@ -69,13 +69,7 @@ from v$diag_alert_ext
 
 ## Backup and Restore
 
-* Cumulate differential backup and restore(jp)
-  * https://www.atmarkit.co.jp/ait/articles/0611/02/news126_2.html
-  * https://www.oracle.com/technetwork/jp/database/articles/kusakabe/kusakabe-8-5172663-ja.html
-* Oracle stream(replication) official documentation
-  * https://docs.oracle.com/cd/E16338_01/server.112/b61351/toc.htm
-* Oracle stream (jp)
-  * https://blogs.oracle.com/supportjp/oracle-database-oracle-streams
+* [Oracle Backup and Restore](ORACLE-BackupRestore)
 
 ## Tuning
 
