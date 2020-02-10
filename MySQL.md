@@ -11,11 +11,30 @@
 
 ### Innodb
 
-* innodb buffer pool
+* Check tuning point using mysqltuner
+  * You can tune easy by suggestion on mysqltuner
+```
+$ wget https://github.com/major/MySQLTuner-perl/zipball/master
+$ unzip master
+$ cd master
+$ ./mysqltuner.pl
+```
   * https://corporate.inter-edu.com/developper/1373
 
 * innodb storage engine
   * https://enterprisezine.jp/dbonline/detail/3829
+
+* Query Cache Tuning
+```sql
+-- Configuration
+SHOW VARIABLES LIKE '%query_cache%';
+
+-- Usages
+SHOW STATUS LIKE 'Qcache%';
+```
+  * https://qiita.com/tukiyo3/items/797f9916e6494ec33991
+
+
 
 ## Information
 
@@ -28,3 +47,6 @@
 
 * `InnoDB: Doing recovery: scanned up to log sequence number 2938498040110`
   * https://yakst.com/ja/posts/53
+* If you forgot root password...
+  * https://liginc.co.jp/web/programming/mysql/87393
+  * `mysqld_safe --skip-grant-tables &` as Run with no pass
