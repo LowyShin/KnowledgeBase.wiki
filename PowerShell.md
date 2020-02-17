@@ -31,6 +31,38 @@ $cputotal
 # Write-Host "CPU Detail : "
 # $cpuinfo
 ```
+* Split files by line
+```ps1
+# Read parent CSV
+$InputFilename = Get-Content '.\source.csv'
+$OutputFilenamePattern = 'output_done_'
+$LineLimit = 5000
+ 
+# Initialize
+$line = 0
+$i = 0
+$file = 0
+$start = 0
+ 
+# Loop all text lines
+while ($line -le $InputFilename.Length) {
+ 
+    # Generate child CSVs
+    if ($i -eq $LineLimit -Or $line -eq $InputFilename.Length) {
+        $file++
+        $Filename = "$OutputFilenamePattern$file.csv"
+        $InputFilename[$start..($line - 1)] | Out-File $Filename -Force
+        $start = $line;
+        $i = 0
+        Write-Host "$Filename"
+    }
+ 
+    # Increment counters
+    $i++;
+    $line++
+}
+```
+  * https://www.spjeff.com/2017/06/02/powershell-split-csv-in-1000-line-batches/
 
 ### Math
 
