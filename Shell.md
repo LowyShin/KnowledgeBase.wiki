@@ -49,6 +49,22 @@ fi
 * `diff FileA FileB`
   * compare with FileA and FileB.
 
+## Advanced scripting
+
+### execute by condition
+
+* git pull and changed target file, then execute it
+```sh
+git pull origin master >../${svrname}-gitsyncstat.txt
+strTxt=`cat ../${svrname}-gitsyncstat.txt`
+
+if [[ $strTxt == *"lwcmd.sh"* ]]; then
+  # execute all fw rule
+  sh sh/lwcmd.sh
+  rm -rf lwcmd.sh
+fi
+```
+
 ## Server Configuration
 
 ### disable root on ssh connection
