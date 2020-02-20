@@ -1,3 +1,6 @@
+* KB wiki is multi-lingual writing. If you want translate to your language, use google translate!
+  * https://translate.googleusercontent.com/translate_c?depth=1&hl=en&rurl=translate.google.com&sl=auto&sp=nmt4&tl=ja&u=https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki&usg=ALkJrhgmYJ2j5I5KtTO5ROlKUAYf8bQMcw
+
 ## Fully automate servers, robots, IoT by giip.
 
 * Go to giip service Page : http://giipweb.littleworld.net
