@@ -97,6 +97,14 @@ NLS_LANG=Japanese_Japan.JA16EUC
 
 ## Useful SQL
 
+* Find String from Procedure source
+```sql
+SELECT *
+ FROM ALL_SOURCE
+ WHERE TEXT LIKE '%EVENTSTRING%'
+ ORDER BY TYPE, NAME, LINE;
+```
+
 * Japanese Traditional datetime
   * https://www.shift-the-oracle.com/sql/functions/to_date.html
 
