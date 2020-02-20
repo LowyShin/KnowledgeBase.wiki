@@ -89,6 +89,12 @@ NLS_LANG=Japanese_Japan.JA16SJIS
 NLS_LANG=Japanese_Japan.JA16EUC
 ```
 
+※DatabaseをUS7ASCIIに設定して日本語を入れてもDBには正常に記録されるが、読み取りの際にUS7ASCIIにしてもORACLEの仕様上勝手にUTF8に変更される。これはOCI経由ではNLS_LANGパラメータを利用してクライアントのCharactersetを強制に指定できるが、Direct ConnectまたはODBC、JDBCを経由するとUnicodeに変換され文字化けになってしまう。なので文字化けした場合には必ず次の内容をチェックする
+
+* OCIがサポートするクライアントツール
+* NLS_LANG = US7ASCIIになっている(ClientまたはOS Parameter)
+* クライアントツール側に自動変換をOFFにしている
+
 ## Useful SQL
 
 * Japanese Traditional datetime
