@@ -10,3 +10,4 @@
   * Download version 2.9.1 and uncheck exchange Unicode when connection configuration
 * Cursor execution setting
   * https://freelance-jak.com/technology/tools/1652/
+  * See this when error occurred on procedure or cursor
