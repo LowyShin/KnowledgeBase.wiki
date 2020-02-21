@@ -65,6 +65,17 @@ if [[ $strTxt == *"lwcmd.sh"* ]]; then
 fi
 ```
 
+### sed
+
+It can be changed `/` to `|` when error on shell
+```sh
+#before
+sed -e "s/PermitRootLogin yes/PermitRootLogin no/g" /etc/ssh/sshd_config>/etc/ssh/sshd_config_bak
+
+#after
+sed -e "s|PermitRootLogin yes|PermitRootLogin no"|g" /etc/ssh/sshd_config>/etc/ssh/sshd_config_bak
+```
+
 ## Server Configuration
 
 ### disable root on ssh connection
