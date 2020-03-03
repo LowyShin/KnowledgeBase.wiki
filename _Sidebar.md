@@ -21,6 +21,7 @@
 * [Classic ASP](https://github.com/LowyShin/KB-ClassicASP/wiki)
 * [wsf](https://github.com/LowyShin/KB-ClassicASP/wiki/wsf)
 * [Python](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Python)
+* [HTML](HTML)
 
 ### Tools
 
