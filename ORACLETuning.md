@@ -65,9 +65,9 @@ SELECT
       ,a.num_rows
       , b.MB
 FROM all_tables a
-      , (Select Segment_Name,Sum(bytes)/1024/1024 MB From all_segments Group By Segment_Name) b
+      , (Select Segment_Name,Sum(bytes)/1024/1024 MB From user_segments Group By Segment_Name) b
 WHERE a.table_name = b.Segment_Name
-ORDER BY a.num_rows desc, b.MB desc;
+ORDER BY b.MB desc, a.num_rows desc;
 ```
 
 * FInd table owner and size(rownum) check
