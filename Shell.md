@@ -45,6 +45,10 @@ fi
 * mv
   * `` for i in `find /orgpath -mtime +15 -type f`; do mv $i /targetpath; done ``
     * The files over 15 days from /orgpath to /targetpath
+* if you can not work cp and mv force on shell scripts, then use it
+  * `\cp -f origin.txt target.txt`
+  * `\mv -f origin.txt target.txt`
+  * ignore alias command recent version of linux.
 
 * `diff FileA FileB`
   * compare with FileA and FileB.
