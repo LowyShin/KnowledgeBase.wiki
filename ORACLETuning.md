@@ -61,14 +61,16 @@ order by count(1) desc, machine, sql_text
   * https://www.zanmai.net/blog/data/252.html
 ```sql
 SELECT 
-      a.table_name
-      ,a.num_rows
-      , b.MB
+	a.owner
+	, a.table_name
+	,a.num_rows
+	, b.MB
 FROM all_tables a
       , (Select Segment_Name,Sum(bytes)/1024/1024 MB From user_segments Group By Segment_Name) b
 WHERE a.table_name = b.Segment_Name
 ORDER BY b.MB desc, a.num_rows desc;
 ```
+if you can not see row number, execute below system procedure gather_table_stat
 
 * FInd table owner and size(rownum) check
 ```sql
