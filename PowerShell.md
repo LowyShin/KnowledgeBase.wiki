@@ -1,9 +1,18 @@
 
+## Basic information and tips
+
+* File extension : `ps1`
+
+* Basic execute command : `powershell -C "myshell.ps1"`
+
 * Permission control
   * `Get-ExcutionPolicy`
   * `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned -Force`
+    * If you see permission error, then execute above once.
     * It can be executed when download ps1 script
   * Ref : https://github.com/LowyShin/giipdoc-ko/wiki/Powershell-%EA%B6%8C%ED%95%9C-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0
+
+## Advanced tips
 
 * Export-Csv
   * ex :  ``Get-EventLog system | Export-Csv -path syslog.csv -Encoding UTF8 -NoTypeInformation -Delimiter `t ``
