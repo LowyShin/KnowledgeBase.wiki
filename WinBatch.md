@@ -4,4 +4,5 @@
   * http://piyopiyocs.blog115.fc2.com/blog-entry-731.html
   * `start /MIN %test.bat %*`
 * Using `CMD`
+  * https://stackoverflow.com/questions/9232308/how-do-i-minimize-the-command-prompt-from-my-bat-file
   * `cmd.exe /c start /min myfile.bat ^& exit`
