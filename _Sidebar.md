@@ -12,7 +12,7 @@
   * [ORACLETuning](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/ORACLETuning)
   * [TableSpaceManagement](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/TableSpaceManagement)
   * [Characterset(Official)](https://www.oracle.com/technetwork/jp/content/charcterset-250314-ja.pdf)
-  * [datetime](datetime)
+  * [datetime](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/datetime)
 * [MySQL](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/MySQL)
 * [Apache-Drill](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Apache-Drill)
 * [A5MK2-MultiDBMSTool](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/A5MK2)
@@ -22,7 +22,7 @@
 * [Classic ASP](https://github.com/LowyShin/KB-ClassicASP/wiki)
 * [wsf](https://github.com/LowyShin/KB-ClassicASP/wiki/wsf)
 * [Python](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Python)
-* [HTML](HTML)
+* [HTML](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/HTML)
 
 ### Tools
 
@@ -35,13 +35,13 @@
 * [Shell](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Shell)
 * [crontab](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/crontab)
 * [PowerShell](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/PowerShell)
-* [Windows batch](WinBatch)
+* [Windows batch](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/WinBatch)
 * [Azure](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Azure)
 * [KnownPort(wikipedia)](https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers)
 
 ### OS
 
-* [CentOS](CentOS)
+* [CentOS](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/CentOS)
 
 ### Hardware
 
