@@ -6,6 +6,7 @@
 
 ### Data(DBMS, NoSQL)
 
+* [MachineLearning](MachineLearning)
 * [SQL Server](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/SQL-Server)
 * [ORACLE](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/ORACLE)
   * [Installation](ORACLEInstallTips)
