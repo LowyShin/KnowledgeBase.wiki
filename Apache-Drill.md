@@ -10,6 +10,8 @@ Official : https://drill.apache.org/
 
 ### Linux
 
+* 日本語 : https://talklowy-jp.blogspot.com/2020/03/apache-drilldata-scientist.html#more
+
 * Download Drill
   * http://apache.mirrors.hoobly.com/drill/drill-1.17.0/apache-drill-1.17.0.tar.gz
 * Run drill-embedded
