@@ -94,12 +94,9 @@ echo ${lwStr%.*}
 # -> giipasp.azurewebsites
 echo ${lwStr%%.*}
 # -> giipasp
-
-echo ${HOGE}
-# -> /home/user/hoge
-echo ${HOGE#*.}
+echo ${lwStr#*.}
 # -> azurewebsites.net
-echo ${HOGE##*.}
+echo ${lwStr##*.}
 # -> net
 ```
 
