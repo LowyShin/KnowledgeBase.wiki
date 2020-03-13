@@ -81,7 +81,28 @@ sed -e "s|PermitRootLogin yes|PermitRootLogin no"|g" /etc/ssh/sshd_config>/etc/s
 ```
 
 * using one method without MID, SUBSTR, LEFT, RIGHT
-  * https://qiita.com/koara-local/items/04d3efd1031ea62d8db5
+  ```sh
+  lwStr="giipasp.azurewebsites.net"
+
+  echo ${lwStr:0:2}
+  # -> gi
+  echo ${lwStr:4}
+  # -> .net
+  echo ${lwStr:0:-4}
+  # -> giipasp.azurewebsites
+  echo ${lwStr%.*}
+  # -> giipasp.azurewebsites
+  echo ${lwStr%%.*}
+  # -> giipasp
+
+  echo ${HOGE}
+  # -> /home/user/hoge
+  echo ${HOGE#*.}
+  # -> azurewebsites.net
+  echo ${HOGE##*.}
+  # -> net
+  ```
+
 
 ## Server Configuration
 
