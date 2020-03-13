@@ -81,28 +81,27 @@ sed -e "s|PermitRootLogin yes|PermitRootLogin no"|g" /etc/ssh/sshd_config>/etc/s
 ```
 
 * using one method without MID, SUBSTR, LEFT, RIGHT
-  ```sh
-  lwStr="giipasp.azurewebsites.net"
+```sh
+lwStr="giipasp.azurewebsites.net"
 
-  echo ${lwStr:0:2}
-  # -> gi
-  echo ${lwStr:4}
-  # -> .net
-  echo ${lwStr:0:-4}
-  # -> giipasp.azurewebsites
-  echo ${lwStr%.*}
-  # -> giipasp.azurewebsites
-  echo ${lwStr%%.*}
-  # -> giipasp
+echo ${lwStr:0:2}
+# -> gi
+echo ${lwStr:4}
+# -> .net
+echo ${lwStr:0:-4}
+# -> giipasp.azurewebsites
+echo ${lwStr%.*}
+# -> giipasp.azurewebsites
+echo ${lwStr%%.*}
+# -> giipasp
 
-  echo ${HOGE}
-  # -> /home/user/hoge
-  echo ${HOGE#*.}
-  # -> azurewebsites.net
-  echo ${HOGE##*.}
-  # -> net
-  ```
-
+echo ${HOGE}
+# -> /home/user/hoge
+echo ${HOGE#*.}
+# -> azurewebsites.net
+echo ${HOGE##*.}
+# -> net
+```
 
 ## Server Configuration
 
