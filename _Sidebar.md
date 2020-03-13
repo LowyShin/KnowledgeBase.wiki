@@ -30,6 +30,7 @@
 * [git](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/git)
 * [GoogleSheet](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/GSheet)
 * [UiPath(RPA)](https://github.com/LowyShin/lwrpa-uip-study-ja/wiki)
+* [Excel](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Excel)
 
 ### Management
 
