@@ -123,6 +123,14 @@ select dtA - dtB as sDatediff from TableA;
 ```
   * https://www.shift-the-oracle.com/sql/functions/function-base-reference-2.html
 
+* ADD_MONTH()
+```sql
+SELECT  TO_CHAR (ADD_MONTHS (SYSDATE, -1), 'YYYYMM')  AS m1
+  , TO_CHAR (ADD_MONTHS (SYSDATE, -2), 'YYYYMM')  AS m2
+  , TO_CHAR (ADD_MONTHS (SYSDATE, -3), 'YYYYMM')  AS m3
+FROM    dual;
+```
+
 * Create DDL script
 ```sql
 select dbms_metadata.get_ddl('TABLE','TableName','Owner') from dual;
