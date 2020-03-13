@@ -45,6 +45,8 @@ SHOW STATUS LIKE 'Qcache%';
 
 ## Trouble shooting
 
+* extend timeout from MySQL Workbench client
+  * http://oboe2uran.hatenablog.com/entry/2016/03/21/102931
 * `InnoDB: Doing recovery: scanned up to log sequence number 2938498040110`
   * https://yakst.com/ja/posts/53
 * If you forgot root password...
