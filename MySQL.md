@@ -23,6 +23,8 @@ $ ./mysqltuner.pl
 
 * innodb storage engine
   * https://enterprisezine.jp/dbonline/detail/3829
+* SQL relative innodb buffer pool size
+  * https://dba.stackexchange.com/questions/27328/how-large-should-be-mysql-innodb-buffer-pool-size
 
 * Query Cache Tuning
 ```sql
@@ -33,8 +35,6 @@ SHOW VARIABLES LIKE '%query_cache%';
 SHOW STATUS LIKE 'Qcache%';
 ```
   * https://qiita.com/tukiyo3/items/797f9916e6494ec33991
-
-
 
 ## Information
 
