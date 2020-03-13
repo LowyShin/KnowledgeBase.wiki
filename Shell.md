@@ -69,7 +69,7 @@ if [[ $strTxt == *"lwcmd.sh"* ]]; then
 fi
 ```
 
-### sed
+### String handling
 
 It can be changed `/` to `|` when error on shell
 ```sh
@@ -79,6 +79,9 @@ sed -e "s/PermitRootLogin yes/PermitRootLogin no/g" /etc/ssh/sshd_config>/etc/ss
 #after
 sed -e "s|PermitRootLogin yes|PermitRootLogin no"|g" /etc/ssh/sshd_config>/etc/ssh/sshd_config_bak
 ```
+
+* using one method without MID, SUBSTR, LEFT, RIGHT
+  * https://qiita.com/koara-local/items/04d3efd1031ea62d8db5
 
 ## Server Configuration
 
