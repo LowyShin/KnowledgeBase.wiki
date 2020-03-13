@@ -115,3 +115,5 @@ alter system set `store.json.all_text_mode` = false
 
 * Apache Arrow(PyArrow)を使って簡単かつ高速にParquetファイルに変換する
   * https://dev.classmethod.jp/business/bigdata/20190614-apache-arrow-parquet/
+* online CSV to JSON converter
+  * http://shancarter.github.io/mr-data-converter/
