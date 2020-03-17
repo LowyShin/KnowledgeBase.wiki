@@ -69,6 +69,9 @@ if [[ $strTxt == *"lwcmd.sh"* ]]; then
 fi
 ```
 
+* Various if condition process
+  * (ja) https://qiita.com/toshihirock/items/461da0f60f975f6acb10
+
 ### String handling
 
 It can be changed `/` to `|` when error on shell
@@ -133,3 +136,8 @@ cat /etc/sudoers | grep wheel
 ```
 `notice : delete comment when commented`
 
+* handling curl status
+  * https://stackoverflow.com/questions/2220301/how-to-evaluate-http-response-codes-from-bash-shell-script
+
+* Trim string
+  * (ja) https://genzouw.com/entry/2019/02/14/081819
