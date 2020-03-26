@@ -123,3 +123,8 @@ where to_char(TIMESTAMP, 'YYYYMMDDHH24MISS') in (select MAX(to_char(TIMESTAMP, '
 order by PARENT_ID, ID
 ;
 ```
+
+* Lock mode explain and solution
+  * (ja) https://www.ex-em.co.jp/oracle-k/oracle-event-%E8%A7%A3%E8%AA%AC/889/
+
+
