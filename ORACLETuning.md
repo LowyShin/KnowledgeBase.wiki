@@ -39,6 +39,11 @@ group by a.sql_text
 order by count(1) desc, sql_text
 ;
 ```
+* Last SQL execute time and source on memory. 
+```sql
+select last_active_time,parsing_schema_name,sql_text from v$sqlarea
+order by last_active_time desc;
+```
 
 * Useful column by SQL on memory
 ```sql
