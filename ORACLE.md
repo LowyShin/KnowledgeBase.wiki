@@ -198,6 +198,15 @@ END;
 * REGEXP_SUBSTR
   * https://www.shift-the-oracle.com/sql/functions/regexp_substr.html
 
+### Triggers
+
+* Enable/disable/compile
+```sql
+alter trigger <triggername> disable;
+alter trigger <triggername> compile;
+alter trigger <triggername> enable;
+```
+
 ### DB Link
 
 * MySQL DB Link
