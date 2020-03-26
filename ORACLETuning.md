@@ -126,5 +126,7 @@ order by PARENT_ID, ID
 
 * Lock mode explain and solution
   * (ja) https://www.ex-em.co.jp/oracle-k/oracle-event-%E8%A7%A3%E8%AA%AC/889/
+* Lock mode description
+  * (ja) https://www.shift-the-oracle.com/lock-event-enqueue/table-lock-matrix.html
 
 
