@@ -11,11 +11,12 @@
 * [MySQL](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/MySQL)
 * [Apache-Drill](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Apache-Drill)
 
-### Language
+### Development
 
+* [DataVisual](https://observablehq.com/@d3/gallery)
+* [Python](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Python)
 * [Javascript](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Javascript)
 * [Classic ASP](https://github.com/LowyShin/KB-ClassicASP/wiki)
-* [Python](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Python)
 
 ### Tools
 
