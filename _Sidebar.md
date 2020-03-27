@@ -20,7 +20,7 @@
 
 ### Development
 
-* [DataVisual](https://observablehq.com/@d3/gallery){:target="_blank"}
+* <a href="https://observablehq.com/@d3/gallery" target="_blank">DataVisual</a>
 * [Python](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Python)
 * [Classic ASP](https://github.com/LowyShin/KB-ClassicASP/wiki)
 * [wsf](https://github.com/LowyShin/KB-ClassicASP/wiki/wsf)
