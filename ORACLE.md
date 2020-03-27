@@ -212,6 +212,10 @@ alter trigger <triggername> enable;
 * MySQL DB Link
   * https://qiita.com/mossi/items/d2a8c8c113738bee9f2d
 
+### AWR / ASH
+
+* https://www.oracle.com/technetwork/jp/ondemand/branch/20150617-awr-2602086-ja.pdf
+
 ## Client
 
 ### Freeware
