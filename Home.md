@@ -1,35 +1,50 @@
+[Translate this page?](https://translate.googleusercontent.com/translate_c?depth=1&hl=en&rurl=translate.google.com&sl=auto&sp=nmt4&tl=ja&u=https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki&usg=ALkJrhgmYJ2j5I5KtTO5ROlKUAYf8bQMcw)
+
 ## [KnowledgeBase](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki)
 
 * [Markdown](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Markdown)
 
 ### Data(DBMS, NoSQL)
 
+* [MachineLearning](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/MachineLearning)
 * [SQL Server](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/SQL-Server)
 * [ORACLE](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/ORACLE)
+  * [Installation](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/ORACLEInstallTips)
   * [ORACLETuning](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/ORACLETuning)
   * [TableSpaceManagement](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/TableSpaceManagement)
+  * [Characterset(Official)](https://www.oracle.com/technetwork/jp/content/charcterset-250314-ja.pdf)
+  * [datetime](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/datetime)
 * [MySQL](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/MySQL)
 * [Apache-Drill](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Apache-Drill)
+* [A5MK2-MultiDBMSTool](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/A5MK2)
 
 ### Development
 
 * [DataVisual](https://observablehq.com/@d3/gallery)
 * [Python](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Python)
-* [Javascript](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Javascript)
 * [Classic ASP](https://github.com/LowyShin/KB-ClassicASP/wiki)
+* [wsf](https://github.com/LowyShin/KB-ClassicASP/wiki/wsf)
+* [HTML](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/HTML)
 
 ### Tools
 
 * [git](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/git)
 * [GoogleSheet](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/GSheet)
 * [UiPath(RPA)](https://github.com/LowyShin/lwrpa-uip-study-ja/wiki)
+* [Excel](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Excel)
 
 ### Management
 
-* [Shell](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Shell)
+* [Shell/bash](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Shell)
 * [crontab](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/crontab)
 * [PowerShell](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/PowerShell)
+* [Windows batch](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/WinBatch)
 * [Azure](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Azure)
+* [KnownPort(wikipedia)](https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers)
+
+### OS
+
+* [CentOS](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/CentOS)
 
 ### Hardware
 
