@@ -58,6 +58,14 @@ fi
     * list physical devices and format status
   * `fdisk /dev/sdb`
     * partitioning `/dev/sdb`
+    * p : Check status selected partition
+    * g : gpt mode change
+    * n : Create new partition
+    * w : Save changed
+  * `mkfs.ext4 /dev/sdb1`
+    * format partition of `sdb1`
+  * `mkdir -p /data2`
+  * `mount /dev/sdb1 /data2`
 
 ## Advanced scripting
 
