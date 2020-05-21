@@ -34,6 +34,7 @@
 * [Excel](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Excel)
 * [VNC](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/VNC)
 * [[Note Tool]]
+* [[Blog]]
 
 ### Management
 
