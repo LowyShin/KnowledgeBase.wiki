@@ -53,6 +53,12 @@ fi
 * `diff FileA FileB`
   * compare with FileA and FileB.
 
+* fdisk
+  * `fdisk -l`
+    * list physical devices and format status
+  * `fdisk /dev/sdb`
+    * partitioning `/dev/sdb`
+
 ## Advanced scripting
 
 ### execute by condition
