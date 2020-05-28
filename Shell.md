@@ -21,7 +21,7 @@ split -d -b 99M -a 3 orgfile.log split_file
   * -b : split each bytes
   * -a n : split number of n
 
-* Check word contains the file
+* Check word contains the file(word exists)
 
 ```shell
 strTxt=`cat ../gitrst.txt`
