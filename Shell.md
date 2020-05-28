@@ -38,6 +38,14 @@ if [ -s $sFileName ]; then
 fi
 ```
 
+* file exists
+```shell
+sFileName="<filename>"
+if [ -e $sFileName ]; then
+  echo "File exist."
+fi
+```
+
 ## Basic command
 
 * du
