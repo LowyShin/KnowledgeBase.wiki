@@ -10,7 +10,8 @@
 * [SQL Server](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/SQL-Server)
 * [ORACLE](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/ORACLE)
   * [Installation](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/ORACLEInstallTips)
-  * [[DDL]]
+  * [DDL](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/DDL)
+  * [Useful SQL](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/UsefulSQL)
   * [ORACLETuning](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/ORACLETuning)
   * [TableSpaceManagement](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/TableSpaceManagement)
   * [Characterset(Official)](https://www.oracle.com/technetwork/jp/content/charcterset-250314-ja.pdf)
