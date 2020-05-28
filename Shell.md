@@ -30,6 +30,14 @@ if [[ $strTxt == *"file changed"* ]]; then
 fi
 ```
 
+* check file size
+```shell
+sFileName="<filename>"
+if [ -s $sFileName ]; then
+  echo "File size is not zero."
+fi
+```
+
 ## Basic command
 
 * du
