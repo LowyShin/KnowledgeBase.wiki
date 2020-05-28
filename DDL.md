@@ -17,3 +17,15 @@ select * from <tablenameorg>
 ;
 ```
 
+## Add Constraint(PK, Primary Key)
+
+Find primary key from original table
+```sql
+select OWNER, CONSTRAINT_NAME, TABLE_NAME from all_constraints where CONSTRAINT_TYPE = 'P' and TABLE_NAME = '<tablename>';
+```
+
+Add primary key
+```sql
+alter table <tablename>
+add constraint <tablename>_PK primary key (<Field1>) ;
+```
