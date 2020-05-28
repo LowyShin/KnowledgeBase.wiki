@@ -34,7 +34,7 @@ select mod(10, 7) from dual;
 ```
 
 
-## Useful SQL
+## Others
 
 * Find String from Procedure source
 ```sql
