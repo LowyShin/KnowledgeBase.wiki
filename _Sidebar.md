@@ -36,8 +36,8 @@
 * [Excel](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Excel)
 * [VNC](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/VNC)
 * [VPN](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/VPN)
-* [[Note Tool]]
-* [[Blog]]
+* [Note Tool](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Note-Tool)
+* [Blog](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Blog)
 
 ### Management
 
