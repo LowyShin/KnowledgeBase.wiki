@@ -1,3 +1,13 @@
 * Convert cell string type force
   * `=TEXT(date,format)`
   * https://exceljet.net/formula/convert-date-to-text
+
+* get End date from string type date
+  * A1 : 20200501
+  * A2 : `=TEXT(EOMONTH(DATE(MID(A1, 1, 4), MID(A1, 5, 2), "01"),-1), "yyyymmdd")`
+    * result : 20200430
+  * A3 : `=TEXT(EOMONTH(DATE(MID(A1, 1, 4), MID(A1, 5, 2), "01"),0), "yyyymmdd")`
+    * result : 20200531
+  * A4 : `=TEXT(EOMONTH(DATE(MID(A1, 1, 4), MID(A1, 5, 2), "01"),1), "yyyymmdd")`
+    * result : 20200630
+ 
