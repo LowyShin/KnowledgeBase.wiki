@@ -52,3 +52,14 @@ SHOW STATUS LIKE 'Qcache%';
 * If you forgot root password...
   * https://liginc.co.jp/web/programming/mysql/87393
   * `mysqld_safe --skip-grant-tables &` as Run with no pass
+
+## Useful SQL
+
+* Update join 
+```sql
+UPDATE users a
+LEFT JOIN userlog b
+ON a.userid = b.userid
+SET a.point = a.point + 100
+WHERE b.loginstatus = 1;
+```
