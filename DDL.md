@@ -11,10 +11,16 @@ tablespace USR_D01
 ;
 ```
 
+* Copy table
 ```sql
 create table <tablename> tablespace USR_D01 as
 select * from <tablenameorg>
 ;
+```
+
+* Change table name
+```sql
+ALTER TABLE TAB_A RENAME TO TAB_B;
 ```
 
 ## Add Constraint(PK, Primary Key)
