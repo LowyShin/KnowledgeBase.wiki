@@ -29,3 +29,12 @@ Add primary key
 alter table <tablename>
 add constraint <tablename>_PK primary key (<Field1>) ;
 ```
+
+## Get ddl script
+
+```sql
+-- if use long when ddl script be truncated
+set long 100000
+select dbms_metadata.get_ddl('TABLE','TableName','Owner') from dual;
+select dbms_metadata.get_ddl('Procedure','ProcedureName','Owner') from dual;
+```
