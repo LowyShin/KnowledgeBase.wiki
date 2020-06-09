@@ -1,3 +1,10 @@
+## OS Version
+
+```
+cat /etc/redhat-release 
+cat /etc/issue
+```
+
 ## Trouble shooting
 
 * Cannot connect internet
