@@ -25,3 +25,7 @@ yum install --enablerepo=epel lsyncd
 * Additional func of rsync
 * Refferal
   * https://hacknote.jp/archives/5918/
+
+### Github or Gitlab
+
+* You may your own sync function using git webhook
