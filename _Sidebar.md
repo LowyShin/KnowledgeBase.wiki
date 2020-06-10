@@ -47,6 +47,7 @@
 * [PowerShell](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/PowerShell)
 * [Windows batch](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/WinBatch)
 * [Azure](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Azure)
+* [File Sync](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Sync)
 * [KnownPort(wikipedia)](https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers)
 
 ### OS
