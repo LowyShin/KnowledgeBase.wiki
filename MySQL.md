@@ -63,3 +63,8 @@ ON a.userid = b.userid
 SET a.point = a.point + 100
 WHERE b.loginstatus = 1;
 ```
+
+## Shell
+
+* do not ask password when running cron job or shell batch
+  * https://qiita.com/goto_yoshiki/items/4f75568799c044df811d
