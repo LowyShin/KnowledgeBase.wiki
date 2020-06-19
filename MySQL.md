@@ -32,6 +32,9 @@ $ ./mysqltuner.pl
 * SQL relative innodb buffer pool size
   * https://dba.stackexchange.com/questions/27328/how-large-should-be-mysql-innodb-buffer-pool-size
 
+* show innodb engine information
+  * `SHOW ENGINE INNODB STATUS\G`
+
 * Query Cache Tuning
 ```sql
 -- Configuration
