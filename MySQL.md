@@ -13,6 +13,9 @@
   * https://www.percona.com/blog/2015/07/30/why-base64-outputdecode-rows-does-not-print-row-events-in-mysql-binary-logs/
     * Decode binary log
 
+* Running option
+  * https://dev.mysql.com/doc/refman/5.6/en/mysql-command-options.html
+
 ## Tuning
 
 ### Innodb
