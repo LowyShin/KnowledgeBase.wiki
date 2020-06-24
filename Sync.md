@@ -17,6 +17,15 @@ yum -y install libxml2-devel lua-devel lua-static lsyncd xinetd rdiff-backup rsy
 * easy to cron using rsa(no password by private key)
   * https://qiita.com/hirohiro77/items/2e2e9efb25486d8a9870
 
+* sync using pem key file
+```sh
+rsync -auz -e "ssh -i /home/giip/.ssh/synckey.pem" giip@giipsvr01:/home/giip/LSvr/giipsvr01/queue /home/giip/LSvr/giipsvr01 
+```
+* sync after remove original file
+```sh
+rsync -auz --remove-source-files -e "ssh -i /home/giip/.ssh/synckey.pem" giip@giipsvr01:/home/giip/LSvr/giipsvr01/queue /home/giip/LSvr/giipsvr01 
+```
+
 ### LSync
 
 ```
