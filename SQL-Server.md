@@ -4,4 +4,5 @@
 ## Functions
 
 * `DATEADD(type, interval, sourcedate)`
-* CONVERT : https://talklowy-jp.blogspot.com/2020/06/sql-server-convert-datetime.html
+* `CONVERT(varchar(20), getdate(), 120)` 
+  * https://talklowy-jp.blogspot.com/2020/06/sql-server-convert-datetime.html
