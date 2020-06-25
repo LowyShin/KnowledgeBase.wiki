@@ -10,11 +10,15 @@
 * [SQL Server](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/SQL-Server)
 * [ORACLE](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/ORACLE)
   * [Installation](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/ORACLEInstallTips)
+  * [DDL](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/DDL)
+  * [Useful SQL](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/UsefulSQL)
   * [ORACLETuning](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/ORACLETuning)
   * [TableSpaceManagement](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/TableSpaceManagement)
+  * [Flashback](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Flashback)
   * [Characterset(Official)](https://www.oracle.com/technetwork/jp/content/charcterset-250314-ja.pdf)
   * [datetime](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/datetime)
 * [MySQL](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/MySQL)
+  * [my.cnf](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/my.cnf)
 * [Apache-Drill](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Apache-Drill)
 * [A5MK2-MultiDBMSTool](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/A5MK2)
 
@@ -32,6 +36,10 @@
 * [GoogleSheet](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/GSheet)
 * [UiPath(RPA)](https://github.com/LowyShin/lwrpa-uip-study-ja/wiki)
 * [Excel](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Excel)
+* [VNC](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/VNC)
+* [VPN](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/VPN)
+* [Note Tool](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Note-Tool)
+* [Blog](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Blog)
 
 ### Management
 
@@ -40,6 +48,7 @@
 * [PowerShell](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/PowerShell)
 * [Windows batch](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/WinBatch)
 * [Azure](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Azure)
+* [File Sync](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Sync)
 * [KnownPort(wikipedia)](https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers)
 
 ### OS
