@@ -4,3 +4,4 @@
 ## Functions
 
 * `DATEADD(type, interval, sourcedate)`
+* CONVERT : https://talklowy-jp.blogspot.com/2020/06/sql-server-convert-datetime.html
