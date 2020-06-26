@@ -57,4 +57,10 @@ SELECT　' CREATE SEQUENCE ' || SEQUENCE_NAME ||
 　　　　DECODE (ORDER_FLAG, 'N', ' NOORDER ', 'Y', ' ORDER ')
 　FROM　USER_SEQUENCES
 ```
+* set sequence
+```
+alter sequence
+    <SEQNAME>
+increment by 9999;
+```
 
