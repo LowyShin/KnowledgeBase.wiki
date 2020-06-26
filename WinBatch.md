@@ -6,3 +6,5 @@
 * Using `CMD`
   * https://stackoverflow.com/questions/9232308/how-do-i-minimize-the-command-prompt-from-my-bat-file
   * `cmd.exe /c start /min myfile.bat ^& exit`
+* Sleep
+  * 60 sec sleep using powershell : `powershell sleep 60`
