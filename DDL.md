@@ -59,9 +59,17 @@ FROM ALL_SEQUENCES
 WHERE SEQUENCE_OWNER in ('GIIP');
 ```
 * set sequence
-```
+```sql
 alter sequence
     <SEQNAME>
 increment by 9999;
+```
+* get sequence
+  * Error occurs when current session has no sequence data. It need execute nextval when error occurs
+```sql
+-- next sequence of SEQA
+select SEQA.NEXTVAL from dual;
+-- current sequence of SEQA
+select SEQA.CURRVAL from dual;
 ```
 
