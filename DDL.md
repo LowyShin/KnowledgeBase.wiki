@@ -47,15 +47,15 @@ select dbms_metadata.get_ddl('Procedure','ProcedureName','Owner') from dual;
 
 * Sequence
 ```sql
-SELECT　' CREATE SEQUENCE ' || SEQUENCE_NAME ||
-　　　　' INCREMENT BY ' || TO_CHAR(INCREMENT_BY) ||
-　　　　' START WITH ' || TO_CHAR(LAST_NUMBER) ||
-　　　　' MAXVALUE ' || TO_CHAR(MAX_VALUE) ||
-　　　　' MINVALUE ' || TO_CHAR(MIN_VALUE) ||
-　　　　' CACHE ' || TO_CHAR(CACHE_SIZE) ||
-　　　　DECODE (CYCLE_FLAG, 'N', ' NOCYCLE ', 'Y', ' CYCLE ') ||
-　　　　DECODE (ORDER_FLAG, 'N', ' NOORDER ', 'Y', ' ORDER ')
-　FROM　USER_SEQUENCES
+SELECT ' CREATE SEQUENCE ' || SEQUENCE_NAME ||
+	' INCREMENT BY ' || TO_CHAR(INCREMENT_BY) ||
+	' START WITH ' || TO_CHAR(LAST_NUMBER) ||
+	' MAXVALUE ' || TO_CHAR(MAX_VALUE) ||
+	' MINVALUE ' || TO_CHAR(MIN_VALUE) ||
+	' CACHE ' || TO_CHAR(CACHE_SIZE) ||
+	DECODE (CYCLE_FLAG, 'N', ' NOCYCLE ', 'Y', ' CYCLE ') ||
+	DECODE (ORDER_FLAG, 'N', ' NOORDER ', 'Y', ' ORDER ')
+FROM USER_SEQUENCES
 ```
 * set sequence
 ```
