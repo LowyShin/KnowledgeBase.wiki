@@ -52,9 +52,9 @@ SELECT ' CREATE SEQUENCE ' || SEQUENCE_NAME ||
 	' START WITH ' || TO_CHAR(LAST_NUMBER) ||
 	' MAXVALUE ' || TO_CHAR(MAX_VALUE) ||
 	' MINVALUE ' || TO_CHAR(MIN_VALUE) ||
-	' CACHE ' || TO_CHAR(CACHE_SIZE) ||
+	' CACHE ' || TO_CHAR(case when CACHE_SIZE = 0 then 10 else CACHE_SIZE end) ||
 	DECODE (CYCLE_FLAG, 'N', ' NOCYCLE ', 'Y', ' CYCLE ') ||
-	DECODE (ORDER_FLAG, 'N', ' NOORDER ', 'Y', ' ORDER ')
+	DECODE (ORDER_FLAG, 'N', ' NOORDER ', 'Y', ' ORDER ') || ';'
 FROM USER_SEQUENCES
 ```
 * set sequence
