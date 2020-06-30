@@ -47,7 +47,7 @@ select dbms_metadata.get_ddl('Procedure','ProcedureName','Owner') from dual;
 
 * Sequence
 ```sql
-SELECT ' CREATE SEQUENCE ' || SEQUENCE_NAME ||
+SELECT ' CREATE SEQUENCE ' || SEQUENCE_OWNER || '.' || SEQUENCE_NAME ||
 	' INCREMENT BY ' || TO_CHAR(INCREMENT_BY) ||
 	' START WITH ' || TO_CHAR(LAST_NUMBER) ||
 	' MAXVALUE ' || TO_CHAR(MAX_VALUE) ||
@@ -55,7 +55,8 @@ SELECT ' CREATE SEQUENCE ' || SEQUENCE_NAME ||
 	' CACHE ' || TO_CHAR(case when CACHE_SIZE = 0 then 10 else CACHE_SIZE end) ||
 	DECODE (CYCLE_FLAG, 'N', ' NOCYCLE ', 'Y', ' CYCLE ') ||
 	DECODE (ORDER_FLAG, 'N', ' NOORDER ', 'Y', ' ORDER ') || ';'
-FROM USER_SEQUENCES
+FROM ALL_SEQUENCES
+WHERE SEQUENCE_OWNER in ('GIIP');
 ```
 * set sequence
 ```
