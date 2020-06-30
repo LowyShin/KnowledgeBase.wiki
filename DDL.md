@@ -45,7 +45,7 @@ select dbms_metadata.get_ddl('TABLE','TableName','Owner') from dual;
 select dbms_metadata.get_ddl('Procedure','ProcedureName','Owner') from dual;
 ```
 
-* Sequence
+* Copy sequence at same starting point
 ```sql
 SELECT ' CREATE SEQUENCE ' || SEQUENCE_OWNER || '.' || SEQUENCE_NAME ||
 	' INCREMENT BY ' || TO_CHAR(INCREMENT_BY) ||
