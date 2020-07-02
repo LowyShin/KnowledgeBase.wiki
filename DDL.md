@@ -1,3 +1,21 @@
+## Database Link
+
+* Create database link using tnsnames.ora file
+```sql
+create [public] database link GIIPDB connect to GIIPADMIN identified by "GIIPPWD" using 'GIIPDBTNS';
+```
+* tnsnames.ora
+```conf
+GIIPDB =
+  (DESCRIPTION =
+    (ADDRESS = (PROTOCOL = TCP)(HOST = giipdb.littleworld.net)(PORT = 1984))
+    (CONNECT_DATA =
+      (SERVICE_NAME = GIIPDB)
+    )
+  )
+```
+
+
 ## Table
 
 * Create Table
