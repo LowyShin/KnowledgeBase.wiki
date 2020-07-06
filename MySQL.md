@@ -83,8 +83,11 @@ WHERE b.loginstatus = 1;
 
 ## Functions
 
-* converting various datetime format using CAST
+* CAST() - converting various datetime format using CAST
   * http://daas.la.coocan.jp/mysql/kowaza_01_MojiToDate.htm
+
+* DATE_FORMAT()
+  * https://variable.jp/2009/07/14/mysql%E6%97%A5%E4%BB%98%E9%96%A2date_format%E3%82%84time_format/
 
 ## Shell
 
