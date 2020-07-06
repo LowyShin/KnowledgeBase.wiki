@@ -74,8 +74,9 @@ SHOW STATUS LIKE 'Qcache%';
 * If you forgot root password...
   * https://liginc.co.jp/web/programming/mysql/87393
   * `mysqld_safe --skip-grant-tables &` as Run with no pass
-* Can not connect userid
-  * recreate user : https://talklowy-jp.blogspot.com/2020/06/mysql-grant.html
+* Can not effect grant command
+  * resolve to recreate user using grant command
+    * https://talklowy-jp.blogspot.com/2020/06/mysql-grant.html
 
 ## Useful SQL
 
