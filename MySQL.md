@@ -81,6 +81,11 @@ SET a.point = a.point + 100
 WHERE b.loginstatus = 1;
 ```
 
+## Functions
+
+* converting various datetime format using CAST
+  * http://daas.la.coocan.jp/mysql/kowaza_01_MojiToDate.htm
+
 ## Shell
 
 * do not ask password when running cron job or shell batch
