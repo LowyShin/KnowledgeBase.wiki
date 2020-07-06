@@ -11,3 +11,5 @@
 * Cursor execution setting
   * https://freelance-jak.com/technology/tools/1652/
   * See this when error occurred on procedure or cursor
+* Oracle US7ASCII + 2byte language broken character
+  * https://talklowy-jp.blogspot.com/2020/07/oracle.html
