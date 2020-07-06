@@ -1,5 +1,12 @@
 ## Management
 
+* Connect from shell
+  * `mysql -u root -h giipdb.mysql.com -p -P 3306`
+    * `-u` : user
+    * `-p` : ask password
+    * `-h` : host
+    * `-P` : Port
+
 * show running SQL
   * `show processlist;`
   * `show full processlist \G`
