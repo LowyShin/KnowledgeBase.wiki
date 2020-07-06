@@ -58,6 +58,9 @@ SHOW STATUS LIKE 'Qcache%';
 ```
   * https://qiita.com/tukiyo3/items/797f9916e6494ec33991
 
+* tuning writings
+  * https://gihyo.jp/dev/serial/01/MySQL-tuning-scale
+
 ## Information
 
 * Characterset vs collation
