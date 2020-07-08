@@ -39,7 +39,7 @@ yum install --enablerepo=epel lsyncd
 
 * Sync through ftp protocol
   * https://en.wikipedia.org/wiki/Lftp
-  * Usage : https://talklowy-jp.blogspot.com/2020/07/lftpgithub.html
+  * Sync lftp with github : https://talklowy-jp.blogspot.com/2020/07/lftpgithub.html
 
 ### Github or Gitlab
 
