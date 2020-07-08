@@ -35,6 +35,12 @@ yum install --enablerepo=epel lsyncd
 * Refferal
   * https://hacknote.jp/archives/5918/
 
+### LFTP
+
+* Sync through ftp protocol
+  * https://en.wikipedia.org/wiki/Lftp
+  * Usage : https://talklowy-jp.blogspot.com/2020/07/lftpgithub.html
+
 ### Github or Gitlab
 
 * You may your own sync function using git webhook
