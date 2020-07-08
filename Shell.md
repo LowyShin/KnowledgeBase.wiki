@@ -48,6 +48,9 @@ fi
 
 ## Basic command
 
+* date
+  * Various converting datetime string : https://talklowykr.blogspot.com/2020/06/shell-date-command-examples-linux-bash.html
+
 * du
   * Show directory status
   * `du -b /data | sort -n | grep -v test >du-data.txt`
