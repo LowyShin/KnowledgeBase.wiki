@@ -8,6 +8,16 @@
   * For optimal performance in terms of the storage layer, use disks backed by RAID-10. RAID-5 and RAID-6 do not typically provide sufficient performance to support a MongoDB deployment.
   * https://docs.mongodb.com/manual/administration/production-notes/#raid
 
+* Using WiredTiger Storage Engine(V3 ~)
+  * Reduced lock range (DB Lock -> Row Lock)
+  * Can limit cachesizeGB. (MMAP is fully used memory until dead process)
+  * Auto defragment physical data(Auto compaction fragment block)
+  * Separate index and data store.
+  * Ref(ja) - https://qiita.com/oshou/items/03f8dfcedbd63e2a8353
+
+* OS Configuration
+  * Set THP(Transparent Huge Page) OFF
+
 
 ## Benchmark
 
