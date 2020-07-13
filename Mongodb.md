@@ -18,6 +18,8 @@
 * OS Configuration
   * Set THP(Transparent Huge Page) OFF
 
+* Tips
+  * know-how by experience(ja) : https://www.infoq.com/jp/articles/Starting-With-MongoDB/
 
 ## Benchmark
 
