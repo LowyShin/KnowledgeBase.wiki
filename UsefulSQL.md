@@ -134,6 +134,9 @@ END;
 /
 ```
 
+* Group by / ROLLUP
+  * https://qiita.com/q1701/items/2321b9a8674d9796af5b
+
 ### Functions
 
 * REGEXP_SUBSTR
