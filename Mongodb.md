@@ -58,6 +58,9 @@
 * Tips
   * know-how by experience(ja) : https://www.infoq.com/jp/articles/Starting-With-MongoDB/
 
+* performance check
+  * https://www.slideshare.net/tetsutarowatanabe/mongodb-70155001
+
 ## Sharding(Replica set)
 
 * Official best practice
