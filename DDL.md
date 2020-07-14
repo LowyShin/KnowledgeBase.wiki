@@ -91,3 +91,6 @@ select SEQA.NEXTVAL from dual;
 select SEQA.CURRVAL from dual;
 ```
 
+* generate user ddl
+  * https://oracle-base.com/dba/script?category=script_creation&file=user_ddl.sql
+
