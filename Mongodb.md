@@ -58,6 +58,11 @@
 * Tips
   * know-how by experience(ja) : https://www.infoq.com/jp/articles/Starting-With-MongoDB/
 
+## Sharding(Replica set)
+
+* Official best practice
+  * https://www.mongodb.com/blog/post/mongodb-atlas-best-practices-part-3
+
 ## Benchmark
 
 * Mongodb insert performance test
