@@ -21,6 +21,15 @@ yum -y install libxml2-devel lua-devel lua-static lsyncd xinetd rdiff-backup rsy
 ```sh
 rsync -auz -e "ssh -i /home/giip/.ssh/synckey.pem" giip@giipsvr01:/home/giip/LSvr/giipsvr01/queue /home/giip/LSvr/giipsvr01 
 ```
+* sync and remove when original file is removed
+```sh
+rsync -auz --delete -e "ssh -i /home/giip/.ssh/synckey.pem" giip@giipsvr01:/home/giip/LSvr/giipsvr01/queue /home/giip/LSvr/giipsvr01 
+```
+* sync both side
+```sh
+rsync -auz --delete -e "ssh -i /home/giip/.ssh/synckey.pem" giip@giipsvr01:/home/giip/LSvr/giipsvr01/queue /home/giip/LSvr/giipsvr01 
+rsync -auz --delete -e "ssh -i /home/giip/.ssh/synckey.pem" /home/giip/LSvr/giipsvr01 giip@giipsvr01:/home/giip/LSvr/giipsvr01/queue
+```
 * sync after remove original file
 ```sh
 rsync -auz --remove-source-files -e "ssh -i /home/giip/.ssh/synckey.pem" giip@giipsvr01:/home/giip/LSvr/giipsvr01/queue /home/giip/LSvr/giipsvr01 
