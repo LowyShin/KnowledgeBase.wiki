@@ -54,6 +54,14 @@ alter table <tablename>
 add constraint <tablename>_PK primary key (<Field1>) ;
 ```
 
+## Alter table
+
+* Change column spec
+```sql
+alter table TABLENAME
+modify (FIELDNAME1 varchar2(20));
+```
+
 ## Get ddl script
 
 ```sql
