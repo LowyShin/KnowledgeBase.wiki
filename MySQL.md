@@ -92,6 +92,16 @@ SET a.point = a.point + 100
 WHERE b.loginstatus = 1;
 ```
 
+* insert select on duplicate key update
+  * it have to make primary key. Compare with TABLEA and TABLEB by primary key.
+```sql
+insert into TABLEA (FIELDA01, FIELDA02)
+select FIELDB01, FIELDB02
+from TABLEB
+where FIELDB03 = 'formerge'
+on duplicate key update FIELDA02 = FIELDB04
+```
+
 ## Functions
 
 * CAST() - converting various datetime format using CAST
