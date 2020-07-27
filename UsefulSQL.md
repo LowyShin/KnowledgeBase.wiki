@@ -12,16 +12,22 @@ where exists (select 1 from CHRGEQUEUE QC where QC.UID = M.UID)
 * SUBSTR(Substring, left, right)
 ```sql
 /* if you want using left */
-select SUBSTR('mystr', 1, 3)
+select SUBSTR('mystr', 1, 3) from dual;
 -- result : mys
 
 /* if you want using right */
-select SUBSTR('mystr', -3)
+select SUBSTR('mystr', -3) from dual;
 -- result : str
 
 /* if you want using substring */
-select SUBSTR('mystr', 3, 2)
+select SUBSTR('mystr', 3, 2) from dual;
 -- result : st
+```
+
+* replace(sourcetext, findstr, replacestr)
+```sql
+select REPLACE('mystr', 's', 'o') from dual;
+-- result : myotr
 
 ```
 
