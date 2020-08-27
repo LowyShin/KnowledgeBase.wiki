@@ -24,3 +24,9 @@ WHEN NOT MATCHED THEN
 		 A.DEPT_NO )
 ```
 
+* Update join
+```sql
+update TMEMBER M
+set MPNT = (select M.MPNT + Q.MPNTCHRG from CHRGEQUEUE Q where M.UID = Q.UID)
+where exists (select 1 from CHRGEQUEUE QC where QC.UID = M.UID)
+```
