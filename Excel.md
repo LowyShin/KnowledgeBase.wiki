@@ -11,3 +11,16 @@
   * A4 : `=TEXT(EOMONTH(DATE(MID(A1, 1, 4), MID(A1, 5, 2), "01"),1), "yyyymmdd")`
     * result : 20200630
  
+### VLookUp
+
+```vb
+VLOOKUP(Findword, Range, ReturnFieldNumber)
+```
+
+### MAX
+
+```vb
+MAX(A1:B50)
+```
+* if range contains mixed with number and character, then return 0
+
