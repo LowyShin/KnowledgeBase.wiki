@@ -8,6 +8,25 @@
 
 ## Referral SQL
 
+* Locking SQL text
+```sql
+SELECT
+  s.machine,
+  a.sql_text
+FROM v$session s,
+     v$sqlarea a,
+     v$process p
+WHERE s.PREV_HASH_VALUE = a.hash_value
+  AND s.PREV_SQL_ADDR = a.address
+  AND s.paddr = p.addr
+  AND sid in (
+  	select SID from v$lock
+	where type in ('TX', 'XR')
+	)
+order by s.machine
+;
+```
+
 * Count executed SQL by machine
 ```sql
 SELECT
