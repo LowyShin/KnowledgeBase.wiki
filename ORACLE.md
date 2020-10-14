@@ -1,1 +1,10 @@
-[[ORABaseMgmt]]
+  * [Basic Management](https://talklowy-jp.blogspot.com/2020/10/oracle-management-knowledge.html)
+  * [Installation](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/ORACLEInstallTips)
+  * [DDL](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/DDL)
+  * [ORACLETuning](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/ORACLETuning)
+  * [Merge Into/Update Join](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/MERGE)
+  * [Useful SQL](https://talklowy-jp.blogspot.com/2020/10/oracle-useful-sql.html)
+  * [TableSpaceManagement](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/TableSpaceManagement)
+  * [datetime](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/datetime)
+  * [Flashback](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Flashback)
+  * [Characterset(Official)](https://www.oracle.com/technetwork/jp/content/charcterset-250314-ja.pdf)
