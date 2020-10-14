@@ -8,7 +8,8 @@
 
 * [MachineLearning](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/MachineLearning)
 * [SQL Server](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/SQL-Server)
-* [ORACLE](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/ORACLE)
+* ORACLE
+  * [Basic Management](https://talklowy-jp.blogspot.com/2020/10/oracle-management-knowledge.html)
   * [Installation](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/ORACLEInstallTips)
   * [DDL](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/DDL)
   * [ORACLETuning](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/ORACLETuning)
