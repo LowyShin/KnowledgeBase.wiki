@@ -143,6 +143,18 @@ order by PARENT_ID, ID
 ;
 ```
 
+### Tuning information
+
+* DWH tuning, Query statistics (jp)
+  * https://www.oracle.com/jp/technical-resources/articles/pickup.html
+
+### Database movement
+
+* Oracle 11g movement Notes
+  * https://talklowy-jp.blogspot.com/2020/07/oracle_29.html
+
+### Lock management
+
 * Lock mode explain and solution
   * (ja) https://www.ex-em.co.jp/oracle-k/oracle-event-%E8%A7%A3%E8%AA%AC/889/
 * Lock mode description
