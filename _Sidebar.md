@@ -11,7 +11,7 @@
 * ORACLE
   * [Basic Management](https://talklowy-jp.blogspot.com/2020/10/oracle-management-knowledge.html)
   * [Installation](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/ORACLEInstallTips)
-  * [DDL](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/DDL)
+  * [DDL](https://talklowy-jp.blogspot.com/2020/10/oracle-ddl-lowy-knowledgebase.html)
   * [ORACLETuning](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/ORACLETuning)
   * [Merge Into/Update Join](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/MERGE)
   * [Useful SQL](https://talklowy-jp.blogspot.com/2020/10/oracle-useful-sql.html)
