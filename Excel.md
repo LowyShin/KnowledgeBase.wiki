@@ -24,3 +24,9 @@ MAX(A1:B50)
 ```
 * if range contains mixed with number and character, then return 0
 
+### MOD
+```vb
+MOD(2198, 5)
+```
+left number of 2198 devide 5 
+* https://office-hack.com/excel/mod/
