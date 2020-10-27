@@ -174,3 +174,9 @@ cat /etc/sudoers | grep wheel
 
 * Trim string
   * (ja) https://genzouw.com/entry/2019/02/14/081819
+
+* Get PID
+```sh
+mypid=`echo $$`
+echo "$mypid"
+```
