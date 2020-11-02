@@ -62,6 +62,13 @@ alter table TABLENAME
 modify (FIELDNAME1 varchar2(20));
 ```
 
+* Change tablespace
+```sql
+alter table TABLENAME
+move tablespace TBS002;
+```
+
+
 ## Get ddl script
 
 ```sql
