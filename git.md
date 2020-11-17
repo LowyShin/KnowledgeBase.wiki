@@ -52,6 +52,10 @@ git remote add origin https://github.com/LowyShin/myrepo.git
 git push -u --force origin master
 ```
 
+### make branch
+
+* https://qiita.com/TetsuTaka/items/5ab227a8bd2cd7106833
+
 ## Markdown
 
 * Official : https://github.com/dotnet/docs/blob/master/styleguide/template.md#supported-languages
