@@ -168,6 +168,7 @@ cat /etc/group | grep mylogin
 cat /etc/sudoers | grep wheel
 ```
 `notice : delete comment when commented`
+  * https://knooto.info/virtualbox-centos69-sudo/
 
 * handling curl status
   * https://stackoverflow.com/questions/2220301/how-to-evaluate-http-response-codes-from-bash-shell-script
