@@ -33,6 +33,7 @@
 * [Classic ASP](https://github.com/LowyShin/KB-ClassicASP/wiki)
 * [wsf](https://github.com/LowyShin/KB-ClassicASP/wiki/wsf)
 * [HTML](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/HTML)
+  * [HTML(kr)](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/HTML-kr)
 
 ### Tools
 
