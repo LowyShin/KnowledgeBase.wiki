@@ -62,3 +62,8 @@ ALTER DATABASE
   * https://docs.oracle.com/cd/E16338_01/server.112/b61351/toc.htm
 * Oracle stream (jp)
   * https://blogs.oracle.com/supportjp/oracle-database-oracle-streams
+
+### OrgFiles
+
+* https://github.com/LowyShin/KnowledgeBase/wiki/ORACLE-BackupRestore
+
