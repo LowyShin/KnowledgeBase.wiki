@@ -63,7 +63,7 @@ ALTER DATABASE
 * Oracle stream (jp)
   * https://blogs.oracle.com/supportjp/oracle-database-oracle-streams
 
-### OrgFiles
+### OrgFile
 
 * https://github.com/LowyShin/KnowledgeBase/wiki/ORACLE-BackupRestore
 
