@@ -18,6 +18,7 @@
   * [TableSpaceManagement](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/TableSpaceManagement)
   * [datetime](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/datetime)
   * [Flashback](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Flashback)
+  * [BackupRestore](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/ORACLE-BackupRestore)
   * [Characterset(Official)](https://www.oracle.com/technetwork/jp/content/charcterset-250314-ja.pdf)
 * [MySQL](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/MySQL)
   * [my.cnf](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/my.cnf)
