@@ -63,7 +63,9 @@ ALTER DATABASE
 * Oracle stream (jp)
   * https://blogs.oracle.com/supportjp/oracle-database-oracle-streams
 
-### OrgFile
+## Index
 
-* https://github.com/LowyShin/KnowledgeBase/wiki/ORACLE-BackupRestore
+* https://github.com/LowyShin/KnowledgeBase/wiki
 
+* OrgFile
+  * https://github.com/LowyShin/KnowledgeBase/wiki/ORACLE-BackupRestore
