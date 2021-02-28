@@ -33,6 +33,7 @@
 * [Python](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Python)
 * [Classic ASP](https://github.com/LowyShin/KB-ClassicASP/wiki)
 * [wsf](https://github.com/LowyShin/KB-ClassicASP/wiki/wsf)
+* [WMI](WMI)
 * [HTML](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/HTML)
   * [HTML(kr)](https://talklowykr.blogspot.com/2021/01/html-1-html.html)
 
