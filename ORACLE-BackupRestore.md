@@ -24,7 +24,7 @@ restore database;
 recover database;
 ```
 
-### Using Data PUMP (expdt/impdt)
+### Using Data PUMP (expdp/impdp)
 
 * It must execute config backup dir SQL before execute data pump
   * https://qiita.com/toshihirock/items/86931e3c52dc47287dd2
