@@ -109,3 +109,8 @@ NLS_LANG=Japanese_Japan.JA16EUC
 * Toad
   * https://www.quest.com/products/toad-for-oracle/
 
+## Index
+* https://github.com/LowyShin/KnowledgeBase/wiki
+
+### for edit
+* https://github.com/LowyShin/KnowledgeBase/wiki/ORABaseMgmt
