@@ -61,3 +61,9 @@ ECサービスには大体在庫・注文・配送管理機能が含まれかつ
 基本的に事業をすると税務署に申告が必要です。
 全て自分でやってもいいですがかなり時間を要する作業です。
 なので何千円～2万円程で外注できる会計事務所を探して自分でぴったりするサービスを選ぶことをお勧めします。
+
+## Knowledge目次
+
+* https://github.com/LowyShin/KnowledgeBase/wiki
+
+  * 修正用 : https://github.com/LowyShin/KnowledgeBase/wiki/StartupChkJP
