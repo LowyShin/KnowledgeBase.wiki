@@ -41,6 +41,7 @@
 * [git](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/git)
 * [GoogleSheet](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/GSheet)
 * [UiPath(RPA)](https://github.com/LowyShin/lwrpa-uip-study-ja/wiki)
+* [WinAutomation(official)](https://docs.winautomation.com/V9_0/en/winautomation.html)
 * [Excel](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Excel)
 * [VNC](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/VNC)
 * [VPN](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/VPN)
