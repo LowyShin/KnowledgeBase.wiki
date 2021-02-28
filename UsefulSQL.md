@@ -23,6 +23,11 @@ select REPLACE('mystr', 's', 'o') from dual;
 
 ```
 
+* Like including `_` character
+```sql
+select * from all_tables where table_name like 'TBL\_%';
+```
+
 ## Math
 
 * mod
@@ -158,3 +163,8 @@ alter trigger <triggername> enable;
 
 * https://www.oracle.com/technetwork/jp/ondemand/branch/20150617-awr-2602086-ja.pdf
 
+## Index
+* https://github.com/LowyShin/KnowledgeBase/wiki
+
+### for edit
+* https://github.com/LowyShin/KnowledgeBase/wiki/UsefulSQL
