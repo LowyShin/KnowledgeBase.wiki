@@ -75,6 +75,11 @@ from v$diag_alert_ext
 
   * https://github.com/LowyShin/KnowledgeBase/wiki/ORACLETuning
 
+### Change current session and schema
+
+* Change different schema
+  * https://docs.oracle.com/cd/B28359_01/server.111/b28310/general009.htm#ADMIN02101
+
 ## Initialize
 
 * NLS_LANG
