@@ -69,6 +69,7 @@
 ### Hardware
 
 * [Xeon CPU](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Xeon-CPU)
+* [Paloalto FW Lineup](https://www.techmatrix.co.jp/product/paloalto/spec_lineup.html)
 
 ### Hobby
 
