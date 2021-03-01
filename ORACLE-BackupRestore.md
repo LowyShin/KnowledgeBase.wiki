@@ -29,6 +29,28 @@ recover database;
 * It must execute config backup dir SQL before execute data pump
   * https://qiita.com/toshihirock/items/86931e3c52dc47287dd2
 
+* Set export directory on sqlplus
+```sql
+create or replace directory BAK_DIR as '/data/bak';
+```
+* export schema
+```sh
+expdp admin/pass@orcl schemas=servie01 directory=BAK_DIR dumpfile=service01_20210301.dmp logfile=exp.log
+```
+
+* Delete job table if you see error message when execute expdp or impdp
+```
+With the Partitioning, OLAP and Data Mining options
+ORA-31634: job already exists
+ORA-31664: unable to construct unique job name when defaulted
+```
+```sql
+select 'drop table ' || owner_name || '.' || job_name || ';'
+from dba_datapump_jobs
+where state = 'NOT RUNNING';
+```
+  * https://www.twblogs.net/a/5c237063bd9eee16b3db454f
+
 ### Using Export/Import (exp/imp)
 
 ### redo log file
