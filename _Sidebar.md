@@ -23,7 +23,7 @@
 * [MySQL](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/MySQL)
   * [my.cnf](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/my.cnf)
   * [date_format](MySQLDateFormat)
-  * [Replication](Replication)
+  * [Replication](https://talklowykr.blogspot.com/2021/03/mysql-replication.html)
 * [Mongodb](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Mongodb)
 * [Apache-Drill](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Apache-Drill)
 * [A5MK2-MultiDBMSTool](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/A5MK2)
