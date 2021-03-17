@@ -75,3 +75,12 @@ show slave status;
 
 ```
 
+### Ref
+
+* Knowledgebase
+  * https://github.com/LowyShin/KnowledgeBase/wiki
+
+* for edit page
+  * https://github.com/LowyShin/KnowledgeBase/wiki/Replication
+
+
