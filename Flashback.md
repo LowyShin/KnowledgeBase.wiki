@@ -6,5 +6,5 @@ SELECT * FROM MyTable
 AS OF TIMESTAMP TO_TIMESTAMP('20200530032500', 'YYYYMMDDHH24MISS') 
 ```
 * Important
-  * Too many data changes within that time, it occurs error of snapshot, but not snapshot.
+  * Too many data changes within that time, it occurs error of flashback result.
 
