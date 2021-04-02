@@ -23,6 +23,11 @@
 * Start option
   * Official : https://dev.mysql.com/doc/refman/5.6/en/mysql-command-options.html
 
+* stop
+  ```sh
+  mysqladmin -u root -p shutdown
+  ```
+
 * Run from sql file
   * Official : https://dev.mysql.com/doc/refman/8.0/en/mysql-batch-commands.html
 
