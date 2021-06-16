@@ -25,6 +25,7 @@
   * [date_format](MySQLDateFormat)
   * [Replication](https://talklowykr.blogspot.com/2021/03/mysql-replication.html)
   * [MMM-MultiMaster](https://talklowy-jp.blogspot.com/2014/08/mysql-mmm-multi-master-ha.html)
+  * [semaphore bug](https://github.com/LowyShin/KnowledgeBase/blob/master/wiki/MySQL/semaphorebug.md)
 * [Mongodb](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Mongodb)
 * [Apache-Drill](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Apache-Drill)
 * [A5MK2-MultiDBMSTool](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/A5MK2)
