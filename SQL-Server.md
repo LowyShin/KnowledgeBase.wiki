@@ -11,4 +11,15 @@
 
 JSON Query can be used over sql server 2015(?).
 
+* You must filter to existed data, or get error
+```sql
+select * 
+from (
+	select top 200 * 
+	from <tablename>
+	where <jsonfield> like '%status%'
+) A
+where
+	JSON_VALUE(<jsonfield>, '$."status"') = 0
+```
 * https://docs.microsoft.com/ja-jp/sql/t-sql/functions/json-modify-transact-sql?view=sql-server-ver15
