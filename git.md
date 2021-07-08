@@ -60,3 +60,10 @@ git push -u --force origin master
 
 * Official : https://github.com/dotnet/docs/blob/master/styleguide/template.md#supported-languages
 
+## Authentication
+
+* vscode git basic credential logon failed
+  * git application update 
+    * `git update-git-for-windows`
+  * reset windows auth
+    * https://cpoint-lab.co.jp/article/201804/2137/
