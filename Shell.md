@@ -187,3 +187,4 @@ echo "$mypid"
 ## Links
 
 * [KnowledgeBase](https://github.com/LowyShin/KnowledgeBase/wiki/)
+  * [Shell](https://github.com/LowyShin/KnowledgeBase/wiki/Shell)
