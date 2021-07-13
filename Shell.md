@@ -181,3 +181,9 @@ cat /etc/sudoers | grep wheel
 mypid=`echo $$`
 echo "$mypid"
 ```
+
+* [シェルスクリプトの実行を一時停止させる (pause)](https://sites.google.com/site/afcinbash/home/tips/pause)
+
+## Links
+
+* [KnowledgeBase](https://github.com/LowyShin/KnowledgeBase/wiki/)
