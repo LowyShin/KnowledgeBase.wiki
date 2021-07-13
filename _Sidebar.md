@@ -57,6 +57,7 @@
 * [Blog](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Blog)
 * [google news alert](https://www.google.com/alerts#)
 * [Online PDF to JPG](https://pdftoimage.com/ja/)
+* [LoadTest](https://github.com/LowyShin/KnowledgeBase/blob/master/wiki/Tools/LoadTest.md)
 
 ### Management
 
