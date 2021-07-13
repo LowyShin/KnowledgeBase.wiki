@@ -99,6 +99,10 @@
 * [Ebike](https://github.com/LowyShin/KnowledgeBase/blob/master/wiki/Hobby/EBike.md)
 * [Electronic goods](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Electronic-goods)
 
+### Lifestyle
+
+* [Share House](https://github.com/LowyShin/KnowledgeBase/blob/master/wiki/Lifestyle/Sharehouse.md)
+
 ## Giip(RPA Engine)
 
 * [giip docs](https://github.com/LowyShin/giip)
