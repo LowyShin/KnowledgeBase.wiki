@@ -54,6 +54,8 @@
 * [VPN](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/VPN)
 * [Note Tool](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Note-Tool)
 * [Blog](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Blog)
+* [google news alert](https://www.google.com/alerts#)
+
 
 ### Management
 
