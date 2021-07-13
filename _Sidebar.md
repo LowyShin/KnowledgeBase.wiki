@@ -85,6 +85,7 @@
 ### Business
 
 * [Startup checkpoint(jp)](StartupChkJP)
+* [Dev Outsourcing]()
 
 ### Hobby
 
