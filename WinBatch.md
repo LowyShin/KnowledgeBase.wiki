@@ -8,3 +8,7 @@
   * `cmd.exe /c start /min myfile.bat ^& exit`
 * Sleep
   * 60 sec sleep using powershell : `powershell sleep 60`
+
+* Windows ホスト名から文字を抜きとるバッチ
+  * https://qiita.com/gitya107/items/97b65b0df6191e72d22b
+
