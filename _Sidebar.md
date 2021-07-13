@@ -29,7 +29,7 @@
 * [Mongodb](https://github.com/LowyShin/KnowledgeBase/blob/master/wiki/mongodb)
 * [Apache-Drill](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Apache-Drill)
 * [A5MK2-MultiDBMSTool](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/A5MK2)
-* [BI](BI)
+* [BI](https://github.com/LowyShin/KnowledgeBase/wiki/BI)
 * [Referrals](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Referrals)
 
 
