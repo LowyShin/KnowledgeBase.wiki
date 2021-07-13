@@ -30,3 +30,8 @@ MOD(2198, 5)
 ```
 left number of 2198 devide 5 
 * https://office-hack.com/excel/mod/
+
+### Pivot
+
+* [Excel pivot table range change](https://office-hack.com/excel/pivot-table-range-change/)
+
