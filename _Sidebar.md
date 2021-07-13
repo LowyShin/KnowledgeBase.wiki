@@ -85,7 +85,7 @@
 ### Business
 
 * [Startup checkpoint(jp)](StartupChkJP)
-* [Dev Outsourcing]()
+* [Dev Outsourcing](https://github.com/LowyShin/KnowledgeBase/blob/master/wiki/Business/DevOutsourcing.md)
 
 ### Hobby
 
