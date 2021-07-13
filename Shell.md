@@ -184,6 +184,14 @@ echo "$mypid"
 
 * [シェルスクリプトの実行を一時停止させる (pause)](https://sites.google.com/site/afcinbash/home/tips/pause)
 
+### jq(JSON Converter CLI)
+
+* jq
+  * https://medium.com/veltra-engineering/jq-supports-json-to-csv-fb5c951a9575
+  * https://qiita.com/takeshinoda@github/items/2dec7a72930ec1f658af
+  * using bash : https://qiita.com/ryo0301/items/2ac9d11f355f1cf52ea5
+
+
 ## Links
 
 * [KnowledgeBase](https://github.com/LowyShin/KnowledgeBase/wiki/)
