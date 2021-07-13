@@ -87,6 +87,7 @@
 
 ### Hobby
 
+* [Ebike](https://github.com/LowyShin/KnowledgeBase/blob/master/wiki/Hobby/EBike.md)
 * [Electronic goods](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Electronic-goods)
 
 ## Giip(RPA Engine)
