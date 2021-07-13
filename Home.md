@@ -38,10 +38,12 @@
 * [DataVisual](https://observablehq.com/@d3/gallery)
 * [Python](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Python)
 * [Classic ASP](https://github.com/LowyShin/KB-ClassicASP/wiki)
-* [wsf](https://github.com/LowyShin/KB-ClassicASP/wiki/wsf)
+* [wsf/vbs/vba](https://github.com/LowyShin/KB-ClassicASP/wiki/wsf)
 * [WMI](WMI)
 * [HTML](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/HTML)
   * [HTML(kr)](https://talklowykr.blogspot.com/2021/01/html-1-html.html)
+* [Chatbot](https://github.com/LowyShin/KnowledgeBase/blob/master/wiki/AI/Chatbot.md)
+* [PHP](https://github.com/LowyShin/KnowledgeBase/blob/master/wiki/PHP/README.md)
 
 ### Tools
 
@@ -54,6 +56,9 @@
 * [VPN](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/VPN)
 * [Note Tool](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Note-Tool)
 * [Blog](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Blog)
+* [google news alert](https://www.google.com/alerts#)
+* [Online PDF to JPG](https://pdftoimage.com/ja/)
+* [LoadTest](https://github.com/LowyShin/KnowledgeBase/blob/master/wiki/Tools/LoadTest.md)
 
 ### Management
 
@@ -77,15 +82,26 @@
 ### Hardware
 
 * [Xeon CPU](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Xeon-CPU)
-* [Paloalto FW Lineup](https://www.techmatrix.co.jp/product/paloalto/spec_lineup.html)
+* [Paloalto FW](https://github.com/LowyShin/KnowledgeBase/blob/master/wiki/Hardware/Paloalto.md)
+* [Cisco](https://github.com/LowyShin/KnowledgeBase/blob/master/wiki/Hardware/Cisco.md)
+* [Dell](https://github.com/LowyShin/KnowledgeBase/blob/master/wiki/Hardware/Dell.md)
+
 
 ### Business
 
 * [Startup checkpoint(jp)](StartupChkJP)
+* [Dev Outsourcing](https://github.com/LowyShin/KnowledgeBase/blob/master/wiki/Business/DevOutsourcing.md)
+* [Makeshop Reseller partner(jp)](https://www.makeshop.jp/partner/reseller_partner.html)
 
 ### Hobby
 
+* [Lithum-ion Battery](https://github.com/LowyShin/KnowledgeBase/blob/master/wiki/Hobby/Lithium-ion-Battery.md)
+* [Ebike](https://github.com/LowyShin/KnowledgeBase/blob/master/wiki/Hobby/EBike.md)
 * [Electronic goods](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Electronic-goods)
+
+### Lifestyle
+
+* [Share House](https://github.com/LowyShin/KnowledgeBase/blob/master/wiki/Lifestyle/Sharehouse.md)
 
 ## Giip(RPA Engine)
 
