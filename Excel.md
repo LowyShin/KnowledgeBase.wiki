@@ -35,3 +35,7 @@ left number of 2198 devide 5
 
 * [Excel pivot table range change](https://office-hack.com/excel/pivot-table-range-change/)
 
+### datetime
+
+* excel 時間計算
+  * https://www.tipsfound.com/excel/02207
