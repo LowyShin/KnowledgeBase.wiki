@@ -80,7 +80,7 @@
 ### Hardware
 
 * [Xeon CPU](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Xeon-CPU)
-* [Paloalto FW Lineup](https://www.techmatrix.co.jp/product/paloalto/spec_lineup.html)
+* [Paloalto FW](https://github.com/LowyShin/KnowledgeBase/tree/master/wiki/Hardware)
 * [Dell](https://github.com/LowyShin/KnowledgeBase/blob/master/wiki/Hardware/Dell.md)
 
 ### Business
