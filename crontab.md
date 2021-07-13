@@ -12,3 +12,7 @@
 * See crontab log
   * `tail -f /var/log/cron`
   * You can see real-time changes using f option.
+
+## reference
+
+* [cron manual](https://qiita.com/ntkgcj/items/71778e1ec8b27ea03ce5)
