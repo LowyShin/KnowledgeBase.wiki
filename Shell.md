@@ -191,6 +191,13 @@ echo "$mypid"
   * https://qiita.com/takeshinoda@github/items/2dec7a72930ec1f658af
   * using bash : https://qiita.com/ryo0301/items/2ac9d11f355f1cf52ea5
 
+### datetime
+
+* Datetime : https://talklowykr.blogspot.com/2020/06/shell-date-command-examples-linux-bash.html
+
+### vi editor
+
+* vi hot key : https://prev.net-newbie.com/linux/commands/vi.html
 
 ## Links
 
