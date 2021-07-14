@@ -97,6 +97,18 @@ select * from v$lock where block = 1;
 * https://devlights.hatenablog.com/entry/20091005/p1
   * user_tables -> all_tables のようにuserをallに変えたら異なるユーザーが作成したリソースが確認できる。
 
+  * Table size check
+  ```sql
+    SELECT
+        OWNER
+        ,SEGMENT_NAME
+        ,SEGMENT_TYPE
+        ,BYTES
+    FROM
+        DBA_SEGMENTS
+    ;
+  ```
+
 ### Ranking
 
 * https://sql-oracle.com/?p=1246
