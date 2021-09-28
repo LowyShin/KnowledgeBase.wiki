@@ -217,3 +217,6 @@ LINK 36;01      # symbolic link
 
 * [KnowledgeBase](https://github.com/LowyShin/KnowledgeBase/wiki/)
   * [Shell](https://github.com/LowyShin/KnowledgeBase/wiki/Shell)
+
+* [直接叩くと実行できるシェルスクリプトをcronで実行するとエラーになる件](https://blog.boost-up.net/entry/why-crontab-scripts-not-working)
+* [How to print the IP and the Port separately with netstat?](https://stackoverflow.com/questions/30561389/how-to-print-the-ip-and-the-port-separately-with-netstat)
