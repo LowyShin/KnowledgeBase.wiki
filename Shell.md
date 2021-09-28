@@ -199,6 +199,20 @@ echo "$mypid"
 
 * vi hot key : https://prev.net-newbie.com/linux/commands/vi.html
 
+### Change Terminal Color
+
+by shell
+```sh
+cp /etc/DIR_COLORS ~/.dircolors
+vi ~/.dircolors
+``
+
+Find and change color code `~/.dircolors`
+```vim
+DIR 01;36       # directory
+LINK 36;01      # symbolic link 
+```
+
 ## Links
 
 * [KnowledgeBase](https://github.com/LowyShin/KnowledgeBase/wiki/)
