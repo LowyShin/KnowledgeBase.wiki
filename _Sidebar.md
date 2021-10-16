@@ -24,26 +24,26 @@
   * [Characterset(Official)](https://www.oracle.com/technetwork/jp/content/charcterset-250314-ja.pdf)
   * [DBMS STAT](https://github.com/LowyShin/KnowledgeBase/blob/master/wiki/ORACLE/ORADBMSSTAT.md)
 * [MySQL](https://github.com/LowyShin/KnowledgeBase/tree/master/wiki/MySQL)
-  * [my.cnf](https://github.com/LowyShin/KB-KnowledgeBase/wiki/my.cnf)
+  * [my.cnf](https://github.com/LowyShin/KnowledgeBase/wiki/my.cnf)
   * [Replication](https://talklowykr.blogspot.com/2021/03/mysql-replication.html)
   * [MMM-MultiMaster](https://talklowy-jp.blogspot.com/2014/08/mysql-mmm-multi-master-ha.html)
   * [semaphore bug](https://github.com/LowyShin/KnowledgeBase/blob/master/wiki/MySQL/semaphorebug.md)
 * [Redis with MySQL](https://github.com/LowyShin/KnowledgeBase/blob/master/wiki/Redis/README.md)
 * [Mongodb](https://github.com/LowyShin/KnowledgeBase/blob/master/wiki/mongodb)
-* [Apache-Drill](https://github.com/LowyShin/KB-KnowledgeBase/wiki/Apache-Drill)
-* [A5MK2-MultiDBMSTool](https://github.com/LowyShin/KB-KnowledgeBase/wiki/A5MK2)
+* [Apache-Drill](https://github.com/LowyShin/KnowledgeBase/wiki/Apache-Drill)
+* [A5MK2-MultiDBMSTool](https://github.com/LowyShin/KnowledgeBase/wiki/A5MK2)
 * [BI](https://github.com/LowyShin/KnowledgeBase/wiki/BI)
-* [Referrals](https://github.com/LowyShin/KB-KnowledgeBase/wiki/Referrals)
+* [Referrals](https://github.com/LowyShin/KnowledgeBase/wiki/Referrals)
 
 
 ### Development
 
 * [DataVisual](https://observablehq.com/@d3/gallery)
-* [Python](https://github.com/LowyShin/KB-KnowledgeBase/wiki/Python)
-* [Classic ASP](https://github.com/LowyShin/KB-ClassicASP/wiki)
-* [wsf/vbs/vba](https://github.com/LowyShin/KB-ClassicASP/wiki/wsf)
+* [Python](https://github.com/LowyShin/KnowledgeBase/wiki/Python)
+* [Classic ASP](https://github.com/LowyShin/ClassicASP/wiki)
+* [wsf/vbs/vba](https://github.com/LowyShin/ClassicASP/wiki/wsf)
 * [WMI](WMI)
-* [HTML](https://github.com/LowyShin/KB-KnowledgeBase/wiki/HTML)
+* [HTML](https://github.com/LowyShin/KnowledgeBase/wiki/HTML)
   * [HTML(kr)](https://talklowykr.blogspot.com/2021/01/html-1-html.html)
 * [Chatbot](https://github.com/LowyShin/KnowledgeBase/blob/master/wiki/AI/Chatbot.md)
 * [PHP](https://github.com/LowyShin/KnowledgeBase/blob/master/wiki/PHP/README.md)
@@ -52,28 +52,28 @@
 
 * [vscode](https://github.com/LowyShin/KnowledgeBase/blob/master/wiki/vscode/README.md)
 * [git](https://github.com/LowyShin/KnowledgeBase/tree/master/wiki/git)
-* [GoogleSheet](https://github.com/LowyShin/KB-KnowledgeBase/wiki/GSheet)
+* [GoogleSheet](https://github.com/LowyShin/KnowledgeBase/wiki/GSheet)
 * [UiPath(RPA)](https://github.com/LowyShin/lwrpa-uip-study-ja/wiki)
 * [WinAutomation(official)](https://docs.winautomation.com/V9_0/en/winautomation.html)
-* [Excel](https://github.com/LowyShin/KB-KnowledgeBase/wiki/Excel)
-* [VNC](https://github.com/LowyShin/KB-KnowledgeBase/wiki/VNC)
-* [VPN](https://github.com/LowyShin/KB-KnowledgeBase/wiki/VPN)
-* [Note Tool](https://github.com/LowyShin/KB-KnowledgeBase/wiki/Note-Tool)
-* [Blog](https://github.com/LowyShin/KB-KnowledgeBase/wiki/Blog)
+* [Excel](https://github.com/LowyShin/KnowledgeBase/wiki/Excel)
+* [VNC](https://github.com/LowyShin/KnowledgeBase/wiki/VNC)
+* [VPN](https://github.com/LowyShin/KnowledgeBase/wiki/VPN)
+* [Note Tool](https://github.com/LowyShin/KnowledgeBase/wiki/Note-Tool)
+* [Blog](https://github.com/LowyShin/KnowledgeBase/wiki/Blog)
 * [google news alert](https://www.google.com/alerts#)
 * [Online PDF to JPG](https://pdftoimage.com/ja/)
 * [LoadTest](https://github.com/LowyShin/KnowledgeBase/blob/master/wiki/Tools/LoadTest.md)
 
 ### Management
 
-* [Shell/bash](https://github.com/LowyShin/KB-KnowledgeBase/wiki/Shell)
-* [crontab](https://github.com/LowyShin/KB-KnowledgeBase/wiki/crontab)
-* [PowerShell](https://github.com/LowyShin/KB-KnowledgeBase/wiki/PowerShell)
-* [Windows(DOS) batch](https://github.com/LowyShin/KB-KnowledgeBase/wiki/WinBatch)
-* [Wscript/wsf](https://github.com/LowyShin/KB-KnowledgeBase/wiki/Wscript)
+* [Shell/bash](https://github.com/LowyShin/KnowledgeBase/wiki/Shell)
+* [crontab](https://github.com/LowyShin/KnowledgeBase/wiki/crontab)
+* [PowerShell](https://github.com/LowyShin/KnowledgeBase/wiki/PowerShell)
+* [Windows(DOS) batch](https://github.com/LowyShin/KnowledgeBase/wiki/WinBatch)
+* [Wscript/wsf](https://github.com/LowyShin/KnowledgeBase/wiki/Wscript)
 * [AWS](https://github.com/LowyShin/KnowledgeBase/tree/master/wiki/AWS)
-* [Azure](https://github.com/LowyShin/KB-KnowledgeBase/wiki/Azure)
-* [File Sync](https://github.com/LowyShin/KB-KnowledgeBase/wiki/Sync)
+* [Azure](https://github.com/LowyShin/KnowledgeBase/wiki/Azure)
+* [File Sync](https://github.com/LowyShin/KnowledgeBase/wiki/Sync)
 * [KnownPort(wikipedia)](https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers)
 
 ### OS
@@ -85,7 +85,7 @@
 
 ### Hardware
 
-* [Xeon CPU](https://github.com/LowyShin/KB-KnowledgeBase/wiki/Xeon-CPU)
+* [Xeon CPU](https://github.com/LowyShin/KnowledgeBase/wiki/Xeon-CPU)
 * [Paloalto FW](https://github.com/LowyShin/KnowledgeBase/blob/master/wiki/Hardware/Paloalto.md)
 * [Cisco](https://github.com/LowyShin/KnowledgeBase/blob/master/wiki/Hardware/Cisco.md)
 * [Dell](https://github.com/LowyShin/KnowledgeBase/blob/master/wiki/Hardware/Dell.md)
@@ -101,7 +101,7 @@
 
 * [Lithum-ion Battery](https://github.com/LowyShin/KnowledgeBase/blob/master/wiki/Hobby/Lithium-ion-Battery.md)
 * [Ebike](https://github.com/LowyShin/KnowledgeBase/blob/master/wiki/Hobby/EBike.md)
-* [Electronic goods](https://github.com/LowyShin/KB-KnowledgeBase/wiki/Electronic-goods)
+* [Electronic goods](https://github.com/LowyShin/KnowledgeBase/wiki/Electronic-goods)
 
 ### Lifestyle
 
