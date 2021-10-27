@@ -13,9 +13,9 @@
 
 * split - separate the file
   * https://uxmilk.jp/8584
-```shell
-split -d -b 99M -a 3 orgfile.log split_file
-```
+  ```shell
+  split -d -b 99M -a 3 orgfile.log split_file
+  ```
 * options
   * -d : change sub-string to number
   * -b : split each bytes
@@ -85,6 +85,10 @@ fi
     * format partition of `sdb1`
   * `mkdir -p /data2`
   * `mount /dev/sdb1 /data2`
+
+* get current directory name
+  * name only : `basename ``pwd`` `
+  * full path : `pwd`
 
 ## Advanced scripting
 
