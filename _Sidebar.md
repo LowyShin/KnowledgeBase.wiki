@@ -79,7 +79,7 @@
 
 ### OS
 
-* [CentOS](https://talklowy-jp.blogspot.com/2021/04/centos-knowledgebase-giip.html)
+* [CentOS(Linux)](https://talklowy-jp.blogspot.com/2021/04/centos-knowledgebase-giip.html)
 * Android
   * [Rooting app](https://talklowy-jp.blogspot.com/2020/10/android-rooting-app.html)
   * [adb shell](https://talklowy-jp.blogspot.com/2020/10/android-rooting-app.html)
