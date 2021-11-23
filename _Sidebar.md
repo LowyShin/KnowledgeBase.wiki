@@ -80,6 +80,7 @@
 ### OS
 
 * [CentOS(Linux)](https://talklowy-jp.blogspot.com/2021/04/centos-knowledgebase-giip.html)
+* [Windows10](https://github.com/LowyShin/KnowledgeBase/blob/master/wiki/windows/windows10.md)
 * Android
   * [Rooting app](https://talklowy-jp.blogspot.com/2020/10/android-rooting-app.html)
   * [adb shell](https://talklowy-jp.blogspot.com/2020/10/android-rooting-app.html)
