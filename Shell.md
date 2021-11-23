@@ -106,6 +106,8 @@ if [[ $strTxt == *"lwcmd.sh"* ]]; then
 fi
 ```
 
+* [How to Delete Files Older than 30 days in Linux](https://tecadmin.net/delete-files-older-x-days/)
+
 * Various if condition process
   * (ja) https://qiita.com/toshihirock/items/461da0f60f975f6acb10
 
