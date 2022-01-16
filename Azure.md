@@ -9,6 +9,10 @@
 * Django Web App
   * https://docs.microsoft.com/ko-kr/azure/app-service/containers/tutorial-python-postgresql-app
 
+## Trouble Shooting
+
+* [Azure VM 上でローカルの Linux パスワードをリセットする方法](https://docs.microsoft.com/ja-jp/troubleshoot/azure/virtual-machines/reset-password)
+
 ## Pricing
 
 * Azure pricing calculator
