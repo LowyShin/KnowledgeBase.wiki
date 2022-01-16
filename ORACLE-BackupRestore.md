@@ -74,20 +74,24 @@ ALTER DATABASE
            TO '/mnt/sdb1/redolog/redo06.log';
 ```
 
+### Ref Documents
 
 * Oracle backup and restore, duplicate, replica planning(jp)
   * http://cosol.jp/techdb/2019/12/
 * Cumulate differential backup and restore(jp)
   * https://www.atmarkit.co.jp/ait/articles/0611/02/news126_2.html
-  * https://www.oracle.com/technetwork/jp/database/articles/kusakabe/kusakabe-8-5172663-ja.html
-* Oracle stream(replication) official documentation
-  * https://docs.oracle.com/cd/E16338_01/server.112/b61351/toc.htm
-* Oracle stream (jp)
-  * https://blogs.oracle.com/supportjp/oracle-database-oracle-streams
 
-### Official Manual
+### Official Documents
 
 * [バックアップおよびリカバリ・ユーザーズ・ガイド](https://docs.oracle.com/cd/F19136_01/bradv/rman-duplicating-databases.html#GUID-F31F9FCE-B610-49EB-B9DB-44B9AA4E838F)
+* Oracle stream (jp)
+  * https://blogs.oracle.com/supportjp/oracle-database-oracle-streams
+* [高速リカバリ領域の構成](https://docs.oracle.com/cd/E57425_01/121/ADMQS/GUID-D6A541BF-A878-4B45-AFAC-1E921554731E.htm)
+* Oracle stream(replication) official documentation
+  * https://docs.oracle.com/cd/E16338_01/server.112/b61351/toc.htm
+* Cumulate differential backup and restore(jp)
+  * https://www.oracle.com/technetwork/jp/database/articles/kusakabe/kusakabe-8-5172663-ja.html
+
 
 ### Similar Documents
 
