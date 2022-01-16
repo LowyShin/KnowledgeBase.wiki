@@ -91,7 +91,7 @@ ALTER DATABASE
 
 ### Reference
 
-* [Active Duplicate](../ORACLE/ORA-ActiveDuplicate.md)
+* [Active Duplicate](https://github.com/LowyShin/KnowledgeBase/blob/master/wiki/ORACLE/ORA-ActiveDuplicate.md)
 
 ## Index
 
