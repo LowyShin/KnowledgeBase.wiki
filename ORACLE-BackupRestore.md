@@ -89,6 +89,10 @@ ALTER DATABASE
 
 * [バックアップおよびリカバリ・ユーザーズ・ガイド](https://docs.oracle.com/cd/F19136_01/bradv/rman-duplicating-databases.html#GUID-F31F9FCE-B610-49EB-B9DB-44B9AA4E838F)
 
+### Reference
+
+* [Active Duplicate](../ORACLE/ORA-ActiveDuplicate.md)
+
 ## Index
 
 * https://github.com/LowyShin/KnowledgeBase/wiki
