@@ -9,6 +9,17 @@ RMAN
 ```sql
 backup database;
 ```
+* バックアップはdb_recovery_file_destの設定に影響があるので必ず下記を注意すること
+  * db_recovery_file_dest_size = 10TB
+    * サイズがDBデータサイズを超えるとエラーになってバックアップが止まる
+  * db_recovery_file_dest_size 
+    * バックアップしたディスクの容量及びディスクのIOが余裕があることを確認すること
+
+```
+alter system set db_recovery_file_dest_size = 12800G scope=both;
+alter system set db_recovery_file_dest = '/data3/fast_recovery_area/' scope=both;
+```
+
 
 ### RMAN Restore
 
