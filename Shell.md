@@ -50,6 +50,12 @@ fi
 
 * date
   * Various converting datetime string : https://talklowykr.blogspot.com/2020/06/shell-date-command-examples-linux-bash.html
+```sh
+dtnow=`date +%Y%m%d`
+dtprev=`date -d "1 day ago" +%Y%m%d`
+
+echo "Today:${dtnow}, Yesterday:${dtprev}"
+```
 
 * du
   * Show directory status
