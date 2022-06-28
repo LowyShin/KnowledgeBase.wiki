@@ -4,6 +4,10 @@
 
 * [Data Governance - Tableau](https://www.tableau.com/ja-jp/learn/articles/data-governance)
 
+## Data Preperation
+
+* [Data Preperation Tool Comparison - Capterra](https://www.capterra.jp/directory/32747/data-preparation/software)
+
 ## Tools
 
 ### Comparison
