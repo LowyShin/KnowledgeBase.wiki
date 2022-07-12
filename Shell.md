@@ -225,6 +225,20 @@ DIR 01;36       # directory
 LINK 36;01      # symbolic link 
 ```
 
+### httpd
+
+* [Apache の情報をコマンドラインで取得する](https://qiita.com/bezeklik/items/7bbfcbcfeb05c1d57fec)
+```
+httpd -t -D DUMP_CONFIG 2>/dev/null | grep '# In' | awk '{print $4}' # 設定ファイル一覧
+httpd -t -D DUMP_CONFIG 2>/dev/null | grep -v '#'                    # 設定ファイル内容
+httpd -V                 # コンパイル時の設定
+httpd -S -D SSL          # 実行時の設定
+httpd -l                 # 静的モジュール一覧
+httpd -M                 # ロード済みモジュール一覧
+rpm -qi httpd            # パッケージ情報
+rpm -q --changelog httpd # パッケージ更新履歴
+```
+
 ## Links
 
 * [KnowledgeBase](https://github.com/LowyShin/KnowledgeBase/wiki/)
