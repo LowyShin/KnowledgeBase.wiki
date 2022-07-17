@@ -1,3 +1,10 @@
+### disable hibernate
+
+* Using cmd with Administrator permission
+```sh
+powercfg.exe /hibernate off
+```
+
 ### Minimize when start batch file
 
 * Using `start`
