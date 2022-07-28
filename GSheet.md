@@ -2,3 +2,13 @@
   * https://it-soudan.com/how-to-get-distance-with-google-map-api/
 * Calculate Datetime to minute and others
   * https://chaika.hatenablog.com/entry/2018/11/19/151434
+* Convert Bitcoin and ethereum price to country currency
+  * eg) get BTC to JPY price
+  ```gs
+  =GOOGLEFINANCE("Currency:BTCJPY")
+  ```
+* Get Bitcoin or Ethereum pricing history 
+  * eg) BTC to JPY daily price from 367 days before
+  ```gs
+  =GOOGLEFINANCE("Currency:BTCJPY", "price", TODAY() - 367, TODAY(), "DAILY")
+  ```
