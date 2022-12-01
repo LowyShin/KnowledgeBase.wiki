@@ -1,3 +1,5 @@
+- [gsheet conditional formatting based on another cell](https://blog.hubspot.com/marketing/conditional-formatting-google-sheets)
+
 - [import range from other sheet(official)](https://workspace.google.com/blog/product-announcements/g-suite-pro-tips-how-sync-one-spreadsheet-another-google-sheets)
 ```
 =IMPORTRANGE(“https://docs.google.com/spreadsheets/d/1RNez4bhTMt_evAdHrFOBHeBgk1l5HAWVTb43EKpYHR8/edit#gid=0","Sales Revenue by Quarter!A1:C10”)
