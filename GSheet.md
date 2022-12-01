@@ -1,3 +1,5 @@
+- [How to Get the Sheet Name in Google Sheets (Formula)](https://spreadsheetpoint.com/get-sheet-name-google-sheets/)
+
 - [gsheet conditional formatting based on another cell](https://blog.hubspot.com/marketing/conditional-formatting-google-sheets)
 
 - [import range from other sheet(official)](https://workspace.google.com/blog/product-announcements/g-suite-pro-tips-how-sync-one-spreadsheet-another-google-sheets)
@@ -19,3 +21,7 @@
   ```gs
   =GOOGLEFINANCE("Currency:BTCJPY", "price", TODAY() - 367, TODAY(), "DAILY")
   ```
+
+### Links
+
+- [GAS(Google App Script)](https://github.com/LowyShin/KnowledgeBase/blob/master/wiki/google/google-apps-script.md)
