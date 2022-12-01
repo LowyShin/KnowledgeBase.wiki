@@ -1,3 +1,5 @@
+- [How to use the WEEKDAY function in Google Sheets](https://blog.sheetgo.com/google-sheets-formulas/weekday-formula-google-sheets/)
+
 - [How to Get the Sheet Name in Google Sheets (Formula)](https://spreadsheetpoint.com/get-sheet-name-google-sheets/)
 
 - [gsheet conditional formatting based on another cell](https://blog.hubspot.com/marketing/conditional-formatting-google-sheets)
