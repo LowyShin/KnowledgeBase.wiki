@@ -207,6 +207,16 @@ echo "$mypid"
 
 * Datetime : https://talklowykr.blogspot.com/2020/06/shell-date-command-examples-linux-bash.html
 
+- Change Linux Time 
+```sh
+
+### backup org localtime
+cp /etc/localtime /etc/localtime.org
+
+### Change to JST
+ln -sf  /usr/share/zoneinfo/Asia/Tokyo /etc/localtime
+```
+
 ### vi editor
 
 * vi hot key : https://prev.net-newbie.com/linux/commands/vi.html
