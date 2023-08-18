@@ -8,3 +8,7 @@ https://github.com/LowyShin/KnowledgeBase
 You may get all contents for git clone command!
 
 Please contact us when you introduce your products for tips, Thanks!
+
+## お悩みから選択
+
+[自動化スクリプトをAzure上で適用したい](AzureScriptManagement)
