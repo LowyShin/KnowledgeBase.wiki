@@ -259,3 +259,4 @@ rpm -q --changelog httpd # パッケージ更新履歴
 * [直接叩くと実行できるシェルスクリプトをcronで実行するとエラーになる件](https://blog.boost-up.net/entry/why-crontab-scripts-not-working)
 * [How to print the IP and the Port separately with netstat?](https://stackoverflow.com/questions/30561389/how-to-print-the-ip-and-the-port-separately-with-netstat)
 - [wget의 여러가지 사용 방법](https://github.com/LowyShin/KnowledgeBase/blob/master/wiki/shell/wget.md)
+- [シェルスクリプトでWebサービスの動作確認＆エビデンスを作ろう](https://qiita.com/albyte/items/4b47d2831eef24590d5a)
