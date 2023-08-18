@@ -14,7 +14,7 @@ Azure Logic Appsは、ビジュアルデザイナーを使用して自動化さ�
 一方、Azure Automationは、PowerShellスクリプトを使用して自動化されたタスクを実行することができます。Azure上のリソースの管理や監視などのタスクを自動化することに適してます。
 
 - [Azure における統合と自動化の適切なサービスを選ぶ - Microsoft Official](https://learn.microsoft.com/ja-jp/azure/azure-functions/functions-compare-logic-apps-ms-flow-webjobs)
-- [#AzureLogicApps で #AzureAutomation の REST API を実行する（Azure Directory OAuth編）](https://qiita.com/shibatea/items/5737a80d5ff18d0b7e93)
+- [#AzureLogicApps で #AzureAutomation の REST API を実行する（Azure Directory OAuth編） - Qiita](https://qiita.com/shibatea/items/5737a80d5ff18d0b7e93)
 
 
 
