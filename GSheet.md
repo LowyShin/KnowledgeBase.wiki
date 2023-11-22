@@ -1,20 +1,20 @@
 - 최종 갱신일을 자동으로 입력
-  ```gas
-  function insertLastUpdated() {
-    //체크할 시트명 입력
-    var ss = SpreadsheetApp.getActive().getSheetByName('MySheet1'); 
-    var currentRow = ss.getActiveCell().getRow(); 
-    var currentCell = ss.getActiveCell().getValue(); 
-　  //갱신날짜 입력
-    var updateRange = ss.getRange('B2');
-    Logger.log(updateRange);
-    if(currentRow>1){ 
-      if(currentCell) { 
-        updateRange.setValue(new Date());
-      }
+    ```gas
+    function insertLastUpdated() {
+        //체크할 시트명 입력
+        var ss = SpreadsheetApp.getActive().getSheetByName('MySheet1'); 
+        var currentRow = ss.getActiveCell().getRow(); 
+        var currentCell = ss.getActiveCell().getValue(); 
+        //갱신날짜 입력
+        var updateRange = ss.getRange('B2');
+        Logger.log(updateRange);
+        if(currentRow>1){ 
+            if(currentCell) { 
+            updateRange.setValue(new Date());
+            }
+        }
     }
-  }
-  ```
+    ```
 
 - [How to use the WEEKDAY function in Google Sheets](https://blog.sheetgo.com/google-sheets-formulas/weekday-formula-google-sheets/)
 
