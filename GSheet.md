@@ -5,9 +5,11 @@
 - [gsheet conditional formatting based on another cell](https://blog.hubspot.com/marketing/conditional-formatting-google-sheets)
 
 - [import range from other sheet(official)](https://workspace.google.com/blog/product-announcements/g-suite-pro-tips-how-sync-one-spreadsheet-another-google-sheets)
-```
-=IMPORTRANGE(“https://docs.google.com/spreadsheets/d/1RNez4bhTMt_evAdHrFOBHeBgk1l5HAWVTb43EKpYHR8/edit#gid=0","Sales Revenue by Quarter!A1:C10”)
-```
+  ```
+  =IMPORTRANGE(“https://docs.google.com/spreadsheets/d/1RNez4bhTMt_evAdHrFOBHeBgk1l5HAWVTb43EKpYHR8/edit#gid=0","Sales Revenue by Quarter!A1:C10”)
+  ```
+  - 別スプレッドシートを参照 ＆ 自動更新 IMPORTRANGE
+  - gsheet 他ワークブックの読み込み
 
 * Find distance from 2 address on google sheet
   * https://it-soudan.com/how-to-get-distance-with-google-map-api/
