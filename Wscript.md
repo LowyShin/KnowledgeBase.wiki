@@ -53,3 +53,23 @@ msgbox Wscript.Arguments.Item(0)
         .Close
     End With
   ```
+
+```vb
+Private Sub Command1_Click()
+Dim Fso As Variant
+Dim FsoStream As Variant
+'create object
+Set Fso = CreateObject("Scripting.FileSystemObject")
+'open file
+Set FsoStream = Fso.OpenTextFile(App.Path & "\yourfile.txt", ForReading, -1)
+'read file
+Do While Not FsoStream.AtEndOfStream
+    List1.AddItem FsoStream.ReadLine
+Loop
+'close file
+FsoStream.Close
+'clean up
+Set FsoStream = Nothing
+Set Fso = Nothing
+End Sub
+```
