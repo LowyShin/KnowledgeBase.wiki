@@ -1,3 +1,17 @@
+- URL Encoding
+
+```sh
+str=`tail giipAgent.log`
+
+echo "original string"
+echo $str
+
+encode=$(echo $str | jq -Rr '@uri')
+
+echo "URL Encoded..."
+echo $encode
+```
+
 * Performance check
   * https://yakst.com/ja/posts/3601)
   * https://qiita.com/saikoro-steak/items/0ae51b4f5de520b37a44
